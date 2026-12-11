@@ -1,0 +1,76 @@
+﻿family,category,model,class,share
+Lexicon,Entertainment,Manual labels,Positive,0.8323743766781742
+Lexicon,Entertainment,Manual labels,Neutral,0.05331799002685079
+Lexicon,Entertainment,Manual labels,Negative,0.11430763329497506
+Lexicon,Entertainment,VADER_Auto,Positive,0.19907940161104717
+Lexicon,Entertainment,VADER_Auto,Neutral,0.7564250095895666
+Lexicon,Entertainment,VADER_Auto,Negative,0.04449558879938627
+Lexicon,Entertainment,VADER_Manual,Positive,0.7406981204449559
+Lexicon,Entertainment,VADER_Manual,Neutral,0.2186421173762946
+Lexicon,Entertainment,VADER_Manual,Negative,0.04065976217874952
+Lexicon,Entertainment,TextBlob_Auto,Positive,0.13310318373609512
+Lexicon,Entertainment,TextBlob_Auto,Neutral,0.8316072113540468
+Lexicon,Entertainment,TextBlob_Auto,Negative,0.03528960490985807
+Lexicon,Entertainment,TextBlob_Manual,Positive,0.15074798619102417
+Lexicon,Entertainment,TextBlob_Manual,Neutral,0.3379363252780974
+Lexicon,Entertainment,TextBlob_Manual,Negative,0.5113156885308784
+Lexicon,Politics,Manual labels,Positive,0.6070182639031397
+Lexicon,Politics,Manual labels,Neutral,0.18099733223886721
+Lexicon,Politics,Manual labels,Negative,0.21198440385799303
+Lexicon,Politics,VADER_Auto,Positive,0.47055202134208907
+Lexicon,Politics,VADER_Auto,Neutral,0.42089062179355635
+Lexicon,Politics,VADER_Auto,Negative,0.10855735686435461
+Lexicon,Politics,VADER_Manual,Positive,0.5743021346469622
+Lexicon,Politics,VADER_Manual,Neutral,0.30972906403940886
+Lexicon,Politics,VADER_Manual,Negative,0.1159688013136289
+Lexicon,Politics,TextBlob_Auto,Positive,0.42704699363841575
+Lexicon,Politics,TextBlob_Auto,Neutral,0.5025651549353581
+Lexicon,Politics,TextBlob_Auto,Negative,0.07038785142622614
+Lexicon,Politics,TextBlob_Manual,Positive,0.4295977011494253
+Lexicon,Politics,TextBlob_Manual,Neutral,0.5092364532019704
+Lexicon,Politics,TextBlob_Manual,Negative,0.06116584564860427
+Lexicon,Religion,Manual labels,Positive,0.9718364197530864
+Lexicon,Religion,Manual labels,Neutral,0.022762345679012346
+Lexicon,Religion,Manual labels,Negative,0.005401234567901234
+Lexicon,Religion,VADER_Auto,Positive,0.047453703703703706
+Lexicon,Religion,VADER_Auto,Neutral,0.9444444444444444
+Lexicon,Religion,VADER_Auto,Negative,0.008101851851851851
+Lexicon,Religion,VADER_Manual,Positive,0.4533179012345679
+Lexicon,Religion,VADER_Manual,Neutral,0.5381944444444444
+Lexicon,Religion,VADER_Manual,Negative,0.008487654320987654
+Lexicon,Religion,TextBlob_Auto,Positive,0.02546296296296296
+Lexicon,Religion,TextBlob_Auto,Neutral,0.9660493827160493
+Lexicon,Religion,TextBlob_Auto,Negative,0.008487654320987654
+Lexicon,Religion,TextBlob_Manual,Positive,0.03742283950617284
+Lexicon,Religion,TextBlob_Manual,Neutral,0.7098765432098766
+Lexicon,Religion,TextBlob_Manual,Negative,0.2527006172839506
+Lexicon,Science & Health,Manual labels,Positive,0.9887187751813054
+Lexicon,Science & Health,Manual labels,Neutral,0.008863819500402902
+Lexicon,Science & Health,Manual labels,Negative,0.0024174053182917004
+Lexicon,Science & Health,VADER_Auto,Positive,0.11361804995970991
+Lexicon,Science & Health,VADER_Auto,Neutral,0.8827558420628525
+Lexicon,Science & Health,VADER_Auto,Negative,0.0036261079774375505
+Lexicon,Science & Health,VADER_Manual,Positive,0.13174858984689766
+Lexicon,Science & Health,VADER_Manual,Neutral,0.8638195004029009
+Lexicon,Science & Health,VADER_Manual,Negative,0.004431909750201451
+Lexicon,Science & Health,TextBlob_Auto,Positive,0.0265914585012087
+Lexicon,Science & Health,TextBlob_Auto,Neutral,0.9665592264302981
+Lexicon,Science & Health,TextBlob_Auto,Negative,0.00684931506849315
+Lexicon,Science & Health,TextBlob_Manual,Positive,0.032232070910556
+Lexicon,Science & Health,TextBlob_Manual,Neutral,0.9617244157937147
+Lexicon,Science & Health,TextBlob_Manual,Negative,0.0060435132957292505
+Lexicon,Sports,Manual labels,Positive,0.565922920892495
+Lexicon,Sports,Manual labels,Neutral,0.17160243407707912
+Lexicon,Sports,Manual labels,Negative,0.26247464503042595
+Lexicon,Sports,VADER_Auto,Positive,0.5253549695740365
+Lexicon,Sports,VADER_Auto,Neutral,0.3537525354969574
+Lexicon,Sports,VADER_Auto,Negative,0.12089249492900608
+Lexicon,Sports,VADER_Manual,Positive,0.6430020283975659
+Lexicon,Sports,VADER_Manual,Neutral,0.20081135902636918
+Lexicon,Sports,VADER_Manual,Negative,0.15618661257606492
+Lexicon,Sports,TextBlob_Auto,Positive,0.43204868154158216
+Lexicon,Sports,TextBlob_Auto,Neutral,0.43569979716024343
+Lexicon,Sports,TextBlob_Auto,Negative,0.13225152129817444
+Lexicon,Sports,TextBlob_Manual,Positive,0.44056795131845844
+Lexicon,Sports,TextBlob_Manual,Neutral,0.40486815415821503
+Lexicon,Sports,TextBlob_Manual,Negative,0.15456389452332658

@@ -1,0 +1,7 @@
+﻿family,metric,chi2,p,kendall_W,mean_ranks,significant_nemenyi_pairs
+Transformer,accuracy,10.72,0.03,0.536,BanglaBERT_BUET_NLP=1.8; BanglaBERT_Sagor=4.6; BanglaBERT_Kowsher=2.0; mBERT=3.0; XLM-R=3.6,BanglaBERT_BUET_NLP > BanglaBERT_Sagor (p=0.041)
+Transformer,weighted_f1,12.64,0.013,0.632,BanglaBERT_BUET_NLP=1.6; BanglaBERT_Sagor=4.2; BanglaBERT_Kowsher=1.8; mBERT=3.2; XLM-R=4.2,none
+Transformer,consistency,10.0,0.04,0.5,BanglaBERT_BUET_NLP=3.2; BanglaBERT_Sagor=4.8; BanglaBERT_Kowsher=1.9; mBERT=2.6; XLM-R=2.5,BanglaBERT_Kowsher > BanglaBERT_Sagor (p=0.031)
+Lexicon,accuracy,14.04,0.003,0.936,VADER_Auto=2.0; VADER_Manual=1.0; TextBlob_Auto=3.8; TextBlob_Manual=3.2,VADER_Manual > TextBlob_Auto (p=0.003); VADER_Manual > TextBlob_Manual (p=0.036)
+Lexicon,weighted_f1,13.56,0.004,0.904,VADER_Auto=2.0; VADER_Manual=1.0; TextBlob_Auto=3.6; TextBlob_Manual=3.4,VADER_Manual > TextBlob_Auto (p=0.008); VADER_Manual > TextBlob_Manual (p=0.017)
+Lexicon,consistency,12.12,0.007,0.808,VADER_Auto=2.2; VADER_Manual=4.0; TextBlob_Auto=1.2; TextBlob_Manual=2.6,TextBlob_Auto > VADER_Manual (p=0.003)

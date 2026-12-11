@@ -1,0 +1,9 @@
+﻿row_id,group,category,text,label,VADER_Manual|pred,VADER_Auto|pred,TextBlob_Manual|pred,TextBlob_Auto|pred
+5109,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+14133,Positive to Neutral,Politics,"একটার পর একটা উন্নয়ন চলছে, চলবেই চলবে।",Positive,Positive,Neutral,Neutral,Neutral
+1469,Negative to Neutral,Sports,ডাব্বাই মারবে ন্যাশনালে আইসা।,Negative,Negative,Neutral,Negative,Neutral
+1222,Negative to Neutral,Sports,না ভাই। আমি চাই সৌম্য সরকারে কে তিন ফরমেটে ডাকা হোক আবার । ,Negative,Negative,Neutral,Neutral,Neutral
+2849,Positive to Negative,Entertainment,"নাম কি? খোয়াব রাখলে ভালো হয়, চেইন দিয়ে।",Positive,Positive,Negative,Positive,Positive
+7472,Positive to Negative,Religion,এমন মরণ সত্যিই সুসংবাদের।,Positive,Positive,Negative,Positive,Positive
+13451,Negative to Positive,Politics,বাঙালিরা জোকস বুঝে না! এটা মানি না ।,Negative,Negative,Positive,Neutral,Neutral
+1735,Negative to Positive,Sports,দল পেলে ভালো লাগতো কিন্তু সে ত দল পায়নি ভুয়া খবর  দিয়েছেন।,Negative,Negative,Positive,Positive,Positive

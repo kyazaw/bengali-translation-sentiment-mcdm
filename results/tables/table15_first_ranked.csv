@@ -1,0 +1,11 @@
+﻿family,category,Baseline (CRITIC),Equal,Acc 0.7,F1 0.7,Time 0.7,No consistency,No time
+Transformer,Entertainment,Kowsher,Kowsher,BUET,BUET,Kowsher,Kowsher,mBERT/BUET
+Transformer,Politics,BUET,BUET,BUET,BUET,Kowsher/BUET,BUET,BUET
+Transformer,Religion,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher
+Transformer,Science & Health,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher,Kowsher
+Transformer,Sports,BUET,BUET,BUET,BUET,Kowsher,BUET,BUET
+Lexicon,Entertainment,V_Auto,V_Manual,V_Manual,V_Manual,V_Auto,V_Manual,V_Auto/V_Manual
+Lexicon,Politics,V_Auto,V_Auto,V_Manual,V_Manual,V_Auto,V_Auto,TB_Auto/V_Auto
+Lexicon,Religion,V_Manual,V_Manual,V_Manual,V_Manual,V_Auto,V_Manual,V_Manual
+Lexicon,Science & Health,V_Manual,V_Manual,V_Manual,V_Manual,V_Manual,V_Manual,V_Manual
+Lexicon,Sports,V_Auto,V_Auto,V_Manual,V_Manual,V_Auto,V_Auto,V_Auto

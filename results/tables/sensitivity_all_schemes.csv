@@ -1,0 +1,61 @@
+﻿family,category,scheme,weights,topsis_ranks,copras_ranks,spearman_rho,agreement_ratio,same_first_as_baseline_topsis,same_first_as_baseline_copras
+Transformer,Entertainment,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Entertainment,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,1 5 2 3 4,1 5 2 3 4,1.0,1.0,False,False
+Transformer,Entertainment,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,1 5 2 3 4,1 5 2 3 4,1.0,1.0,False,False
+Transformer,Entertainment,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Entertainment,No consistency,0.3325; 0.1944; 0.4731,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Entertainment,No time,0.2138; 0.4193; 0.3669,2 5 3 1 4,1 5 3 2 4,0.9,0.6,False,False
+Transformer,Politics,Equal,0.2500; 0.2500; 0.2500; 0.2500,1 5 2 4 3,1 4 2 5 3,0.9,0.6,True,True
+Transformer,Politics,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,1 4 2 5 3,1 4 2 5 3,1.0,1.0,True,True
+Transformer,Politics,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,1 3 2 5 4,1 3 2 5 4,1.0,1.0,True,True
+Transformer,Politics,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 5 1 3 4,1 5 2 3 4,0.9,0.6,False,True
+Transformer,Politics,No consistency,0.2700; 0.2087; 0.5213,1 5 2 3 4,1 5 2 3 4,1.0,1.0,True,True
+Transformer,Politics,No time,0.1804; 0.3483; 0.4712,1 4 2 5 3,1 4 2 5 3,1.0,1.0,True,True
+Transformer,Religion,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Religion,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Religion,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Religion,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Religion,No consistency,0.2576; 0.2456; 0.4967,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Religion,No time,0.2204; 0.4676; 0.3121,3 5 1 2 4,4 5 1 2 3,0.9,0.6,True,True
+Transformer,Science & Health,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Science & Health,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Science & Health,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Science & Health,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Science & Health,No consistency,0.2532; 0.2520; 0.4948,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Science & Health,No time,0.2079; 0.3064; 0.4857,2 5 1 3 4,2 5 1 3 4,1.0,1.0,True,True
+Transformer,Sports,Equal,0.2500; 0.2500; 0.2500; 0.2500,1 4 2 3 5,1 4 2 3 5,1.0,1.0,True,True
+Transformer,Sports,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,1 4 2 3 5,1 4 2 3 5,1.0,1.0,True,True
+Transformer,Sports,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,1 4 2 3 5,1 4 2 3 5,1.0,1.0,True,True
+Transformer,Sports,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 5 1 3 4,2 5 1 3 4,1.0,1.0,False,False
+Transformer,Sports,No consistency,0.2020; 0.3056; 0.4924,1 5 2 3 4,1 4 2 3 5,0.9,0.6,True,True
+Transformer,Sports,No time,0.2356; 0.2787; 0.4858,1 4 2 3 5,1 4 2 3 5,1.0,1.0,True,True
+Lexicon,Entertainment,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Entertainment,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Entertainment,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Entertainment,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Entertainment,No consistency,0.2780; 0.2408; 0.4812,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Entertainment,No time,0.2510; 0.2381; 0.5109,1 3 2 4,2 1 3 4,0.4,0.25,True,False
+Lexicon,Politics,Equal,0.2500; 0.2500; 0.2500; 0.2500,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Politics,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Politics,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 1 3 4,2 1 3 4,1.0,1.0,False,False
+Lexicon,Politics,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Politics,No consistency,0.2723; 0.2117; 0.5160,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Politics,No time,0.2457; 0.2408; 0.5136,2 4 1 3,1 3 2 4,0.6,0.0,False,True
+Lexicon,Religion,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 1 3 4,2 1 3 4,1.0,1.0,True,True
+Lexicon,Religion,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Religion,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Religion,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,1 2 3 4,1 2 3 4,1.0,1.0,False,False
+Lexicon,Religion,No consistency,0.2572; 0.2512; 0.4915,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Religion,No time,0.2515; 0.2501; 0.4984,2 1 3 4,2 1 3 4,1.0,1.0,True,True
+Lexicon,Science & Health,Equal,0.2500; 0.2500; 0.2500; 0.2500,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Science & Health,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 1 4 3,2 1 4 3,1.0,1.0,True,True
+Lexicon,Science & Health,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 1 4 3,2 1 4 3,1.0,1.0,True,True
+Lexicon,Science & Health,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Science & Health,No consistency,0.2723; 0.2183; 0.5095,2 1 3 4,2 1 4 3,0.8,0.5,True,True
+Lexicon,Science & Health,No time,0.2481; 0.2499; 0.5020,2 1 4 3,2 1 4 3,1.0,1.0,True,True
+Lexicon,Sports,Equal,0.2500; 0.2500; 0.2500; 0.2500,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Sports,Acc 0.7,0.7000; 0.1000; 0.1000; 0.1000,2 1 4 3,2 1 4 3,1.0,1.0,False,False
+Lexicon,Sports,F1 0.7,0.1000; 0.7000; 0.1000; 0.1000,2 1 4 3,2 1 4 3,1.0,1.0,False,False
+Lexicon,Sports,Time 0.7,0.1000; 0.1000; 0.7000; 0.1000,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Sports,No consistency,0.2415; 0.2432; 0.5153,1 2 3 4,1 2 3 4,1.0,1.0,True,True
+Lexicon,Sports,No time,0.2518; 0.2498; 0.4983,1 3 2 4,1 2 3 4,0.8,0.5,True,True

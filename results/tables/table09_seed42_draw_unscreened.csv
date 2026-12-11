@@ -1,0 +1,9 @@
+﻿row_id,group,category,text,label,VADER_Manual|pred,VADER_Auto|pred,TextBlob_Manual|pred,TextBlob_Auto|pred
+5136,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+14133,Positive to Neutral,Politics,"একটার পর একটা উন্নয়ন চলছে, চলবেই চলবে।",Positive,Positive,Neutral,Neutral,Neutral
+10428,Negative to Neutral,Politics,বেয়াদব ইন্ডিয়া। ,Negative,Negative,Neutral,Negative,Neutral
+353,Negative to Neutral,Sports,মাদারচোদ মুমিন। ,Negative,Negative,Neutral,Neutral,Neutral
+2849,Positive to Negative,Entertainment,"নাম কি? খোয়াব রাখলে ভালো হয়, চেইন দিয়ে।",Positive,Positive,Negative,Positive,Positive
+14762,Positive to Negative,Politics,আমাদের নেত্রী বাংলাদেশের অহংকার।,Positive,Positive,Negative,Positive,Neutral
+13660,Negative to Positive,Politics,"মন্তব্য পড়ে যা বুঝলাম, বাঙালি জোকস বুঝে না।",Negative,Negative,Positive,Neutral,Neutral
+13845,Negative to Positive,Politics,এটা নিশ্চয়ই জুলফিকার আলী ভুট্টো অথবা ইয়াহিয়া খানের চক্রান্ত। ,Negative,Negative,Positive,Neutral,Neutral

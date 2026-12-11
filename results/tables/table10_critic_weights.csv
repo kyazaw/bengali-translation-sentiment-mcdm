@@ -1,0 +1,11 @@
+﻿family,category,Accuracy,Weighted F1,Time (s),Consistency
+Transformer,Entertainment,0.1858,0.1435,0.436,0.2347
+Transformer,Politics,0.1474,0.1597,0.4136,0.2793
+Transformer,Religion,0.1705,0.1627,0.4963,0.1704
+Transformer,Science & Health,0.1678,0.167,0.4945,0.1708
+Transformer,Sports,0.1871,0.2388,0.1936,0.3805
+Lexicon,Entertainment,0.219,0.2029,0.1724,0.4056
+Lexicon,Politics,0.1775,0.1701,0.1803,0.4721
+Lexicon,Religion,0.2109,0.2088,0.1829,0.3974
+Lexicon,Science & Health,0.1643,0.1652,0.1769,0.4936
+Lexicon,Sports,0.1929,0.1917,0.1681,0.4472

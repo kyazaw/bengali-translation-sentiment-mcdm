@@ -1,0 +1,1898 @@
+﻿row_id,group,category,text,label,VADER_Manual|pred,VADER_Auto|pred,TextBlob_Manual|pred,TextBlob_Auto|pred
+8,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+17,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+18,Positive to Neutral,Sports,"আলহামদুলিল্লাহ,এটা যেন বাস্তবে রুপ নেয়।",Positive,Positive,Neutral,Neutral,Neutral
+26,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+27,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+33,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+35,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+36,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+38,Positive to Neutral,Sports,কি সিদ্ধান্ত ! ধন্যবাদ কাতার।,Positive,Positive,Neutral,Positive,Neutral
+42,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+46,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+57,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+109,Positive to Neutral,Sports,সাহসী সিদ্ধান্ত। অভিনন্দন। ,Positive,Positive,Neutral,Neutral,Neutral
+116,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+120,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+128,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+140,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+141,Positive to Neutral,Sports,সেই সেই সিদ্ধান্ত। ,Positive,Positive,Neutral,Positive,Neutral
+145,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+158,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+162,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+170,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+178,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+189,Positive to Neutral,Sports,সঠিক সময়ে সঠিক সিদ্ধান্ত। ধন্যবাদ কাতারকে।,Positive,Positive,Neutral,Positive,Positive
+192,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+229,Positive to Neutral,Sports,ঘুমানোর আগে এটা আমার দেখা শেষ পোস্ট। বিদায় ৷ শুভ রাত্রি। ,Positive,Positive,Neutral,Positive,Neutral
+437,Positive to Neutral,Sports,তার সাম্প্রতিক অসাধারণ পারফরম্যান্সের জন্য প্রাপ্য। অভিনন্দন!,Positive,Positive,Neutral,Positive,Positive
+461,Positive to Neutral,Sports,"মাশাআল্লাহ। ভালো খবর।কিন্তু ধারাবাহিকতা ধরে রাখতে হবে।
+
+
+
+
+
+
+
+",Positive,Positive,Neutral,Positive,Neutral
+654,Positive to Neutral,Sports," মাশাআল্লাহ, আলহামদুলিল্লাহ। ",Positive,Positive,Neutral,Neutral,Neutral
+675,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+695,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+705,Positive to Neutral,Sports,আলহামদুলিল্লাহ। দারুন খবর। ,Positive,Positive,Neutral,Positive,Neutral
+710,Positive to Neutral,Sports,আলহামদুল্লিলাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+724,Positive to Neutral,Sports,আলহামদুল্লিলাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+766,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+779,Positive to Neutral,Sports,আলহামদুলিল্লাহ।অপেক্ষায় রইলাম।,Positive,Positive,Neutral,Neutral,Neutral
+780,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+781,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+802,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+803,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+809,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+810,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+821,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+824,Positive to Neutral,Sports,আলহামদুলিল্লাহ।শুভ কামনা।,Positive,Positive,Neutral,Positive,Neutral
+830,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+839,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+840,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+841,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+854,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+858,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+859,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+862,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+871,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+873,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+885,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+886,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+887,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+893,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+895,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+901,Positive to Neutral,Sports,আলহামদুলিল্লাহ ।শুভকামনা রইল।,Positive,Positive,Neutral,Neutral,Neutral
+923,Positive to Neutral,Sports,"মাশরাফির ভাই, আপনি তাড়াতাড়ি সাব্বির ভাইকে দলে ফিরিয়ে আনেন।",Positive,Positive,Neutral,Positive,Neutral
+934,Positive to Neutral,Sports,আলহামদুলিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+938,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+944,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+961,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+962,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+966,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+968,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+971,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+972,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+973,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+974,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+978,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+985,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+988,Positive to Neutral,Sports,আলহামদুলিল্লাহ।এইদিনের অপেক্ষায় ছিলাম।,Positive,Positive,Neutral,Neutral,Neutral
+989,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+990,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+997,Positive to Neutral,Sports,তামিমের যোগ্য পার্টনার।,Positive,Positive,Neutral,Positive,Neutral
+998,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1012,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1018,Positive to Neutral,Sports,ইনশাআল্লাহ।শুভ কামনা।,Positive,Positive,Neutral,Positive,Neutral
+1025,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1026,Positive to Neutral,Sports,আলহামদুলিল্লাহ।শুভ কামনা।,Positive,Positive,Neutral,Positive,Neutral
+1034,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1036,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1037,Positive to Neutral,Sports,যাক আলহামদুলিল্লাহ। ভালো হয়েছে।,Positive,Positive,Neutral,Positive,Neutral
+1041,Positive to Neutral,Sports,আলহামদুলিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+1048,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1049,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1053,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1060,Positive to Neutral,Sports,আলহামদুলিল্লাহ। প্রিয় ক্রিকেটার।,Positive,Positive,Neutral,Neutral,Neutral
+1061,Positive to Neutral,Sports,আলহামদুলিল্লাহ ।,Positive,Positive,Neutral,Neutral,Neutral
+1069,Positive to Neutral,Sports,আলহামদুলিল্লাহ ।,Positive,Positive,Neutral,Neutral,Neutral
+1071,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1074,Positive to Neutral,Sports,বাংলার জনগণের এটাই চাওয়া।,Positive,Positive,Neutral,Neutral,Neutral
+1085,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1089,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1092,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1093,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1110,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1119,Positive to Neutral,Sports,উক্ত ঘটনা কি সত্য? আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+1120,Positive to Neutral,Sports,এনামুল হক বিজয়কে আবারো জাতীয় দলে দেখতে চাই।,Positive,Positive,Neutral,Neutral,Positive
+1121,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1127,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1128,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1157,Positive to Neutral,Sports,টি টুয়েন্টিতে ও?,Positive,Positive,Neutral,Neutral,Neutral
+1158,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1161,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1166,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1175,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1177,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1183,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1192,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1193,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1198,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1199,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1203,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1217,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1220,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1223,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1226,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1248,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1250,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1254,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1273,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1286,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1290,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1291,Positive to Neutral,Sports,"যদি সত্যিই হয়, তাহলে আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Positive
+1314,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1326,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1330,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1334,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1341,Positive to Neutral,Sports,আশরাফুল কে চাই।,Positive,Positive,Neutral,Neutral,Positive
+1346,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1347,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1375,Positive to Neutral,Sports,আলহামদুলিল্লাহ।  ,Positive,Positive,Neutral,Neutral,Neutral
+1376,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+1380,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+1381,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+1403,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+1405,Positive to Neutral,Sports,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+1408,Positive to Neutral,Sports,আলহামদুলিল্লাহ।  ,Positive,Positive,Neutral,Neutral,Neutral
+1411,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1417,Positive to Neutral,Sports,"শুধু বলবেই, নিবেন না ভাই।তবে শুভ কামনা রইলো।",Positive,Positive,Neutral,Positive,Neutral
+1434,Positive to Neutral,Sports,"মাশআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Neutral,Neutral
+1453,Positive to Neutral,Sports,অবশ্যই তাকে দলে নেওয়া দরকার।,Positive,Positive,Neutral,Neutral,Neutral
+1471,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1474,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1501,Positive to Neutral,Sports,সংবাদটা শুনে মনটা ভরে গেল।,Positive,Positive,Neutral,Positive,Positive
+1539,Positive to Neutral,Sports,মন থেকে আশরাফুলের জন্য দোয়া রইলো।,Positive,Positive,Neutral,Neutral,Neutral
+1542,Positive to Neutral,Sports,সংবাদটা শুনে মন্টা ভরে গেল।,Positive,Positive,Neutral,Positive,Positive
+1576,Positive to Neutral,Sports,মাশাআল্লাহ। দোয়া করি।,Positive,Positive,Neutral,Neutral,Neutral
+1582,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1614,Positive to Neutral,Sports,আশরাফুল জাতীয় দলে ফিরে এসো শুভ কামনা রইল ।,Positive,Positive,Neutral,Positive,Neutral
+1631,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1632,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1637,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1646,Positive to Neutral,Sports,সংবাদটা শুনে মন ভরে গেল।,Positive,Positive,Neutral,Positive,Positive
+1662,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1678,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1679,Positive to Neutral,Sports,আলহামদুলিল্লাহ ।,Positive,Positive,Neutral,Neutral,Neutral
+1680,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1685,Positive to Neutral,Sports,যাক আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1692,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1701,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1709,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1723,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1744,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1750,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1759,Positive to Neutral,Sports,আশরাফুলের নাম তো দেখলাম না পরে নিছে  ।তাহলে যাইহোক শুভকামনা রইল।,Positive,Positive,Neutral,Positive,Neutral
+1764,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1765,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1770,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1774,Positive to Neutral,Sports,অপেক্ষায় ছিলাম কখন শুনবো বস দল পাইছে আলহামদুলিল্লাহ ।,Positive,Positive,Neutral,Neutral,Neutral
+1780,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1781,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1784,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1785,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1786,Positive to Neutral,Sports,আশরাফুল যেই দলের আমি ও সেই দলের,Positive,Positive,Neutral,Neutral,Neutral
+1789,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1803,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1808,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1815,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1816,Positive to Neutral,Sports,আমি কুমিল্লার ছেলে তবে সার্পোট করবো সিলেট।,Positive,Positive,Neutral,Neutral,Neutral
+1827,Positive to Neutral,Sports,আমি  সব  সময়।  আশরাফুল  খেলা   দেখার  অপেক্ষায়  থাকি।,Positive,Positive,Neutral,Neutral,Negative
+1865,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1875,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1879,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1905,Positive to Neutral,Sports,আলহামদুলিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+1911,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1914,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1917,Positive to Neutral,Sports,আমি সিলেটের সাপোটার।,Positive,Positive,Neutral,Neutral,Neutral
+1930,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1933,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+1952,Positive to Neutral,Sports,"ধন্যবাদ। সিলেট দলকে, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+1961,Positive to Neutral,Sports,আমিও সিলেট  সাপোরট করবো।,Positive,Positive,Neutral,Neutral,Neutral
+2034,Positive to Neutral,Sports,আমার বাড়ি  কুমিল্লা  সাপট করবো আশরাফুলের  ছিলেট।,Positive,Positive,Neutral,Neutral,Neutral
+2135,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2141,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2172,Positive to Neutral,Sports,সিলেট এগিয়ে যাবে।,Positive,Positive,Neutral,Neutral,Neutral
+2181,Positive to Neutral,Sports,আশরাফুল ভাই সেঞ্চুরি চাই।,Positive,Positive,Neutral,Neutral,Positive
+2192,Positive to Neutral,Sports,সাবাস বিসি বি ।,Positive,Positive,Neutral,Neutral,Neutral
+2211,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2234,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2272,Positive to Neutral,Sports,দলে নেয়া উচিত ক্রিকেট বিশ্বের অন্যতম এক নাম।,Positive,Positive,Neutral,Positive,Neutral
+2281,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2324,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2340,Positive to Neutral,Sports,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2393,Positive to Neutral,Sports,গায়ক কিন্তু সেই।,Positive,Positive,Neutral,Positive,Neutral
+2525,Positive to Neutral,Entertainment,আল্লাহ তুমি সুস্থ করে দাও।,Positive,Positive,Neutral,Neutral,Neutral
+2606,Positive to Neutral,Entertainment,আল্লাহ সবাইকে সঠিক বুঝ দান করুন আমিন।,Positive,Positive,Neutral,Positive,Positive
+2607,Positive to Neutral,Entertainment,আল্লাহ সবাইকে সঠিক বুঝ দান করুন আমিন।,Positive,Positive,Neutral,Positive,Positive
+2615,Positive to Neutral,Entertainment,আসসালামু ওয়ালাইকুম।,Positive,Positive,Neutral,Neutral,Neutral
+2876,Positive to Neutral,Entertainment,নর্তকির ঘরে আউলিয়া দিও আল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+2978,Positive to Neutral,Entertainment,দাদী আমায় সাইকেল কিনে দাও তারা তারি ,Positive,Positive,Neutral,Neutral,Neutral
+3115,Positive to Neutral,Entertainment,"হে আল্লাহ, এই সব আর সহ্য করতে পারছি না। আপনি সবাইকে হেফাজত করুন।",Positive,Positive,Neutral,Neutral,Neutral
+3161,Positive to Neutral,Entertainment,আপনার মাকে ডাক দেন এটাই তো ভাষা।,Positive,Positive,Neutral,Positive,Neutral
+3176,Positive to Neutral,Entertainment,"আপনার মাকে ডাক দেন, এটাই তো ভাষা।",Positive,Positive,Neutral,Positive,Neutral
+3194,Positive to Neutral,Entertainment,আল্লাহু আকবর। আলহামদুলিল্লাহ। আমিন।,Positive,Positive,Neutral,Positive,Neutral
+3212,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। মহান উদ্যোগ।,Positive,Positive,Neutral,Positive,Neutral
+3238,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ! অত্যন্ত প্রশংসনীয় সিদ্ধান্ত।,Positive,Positive,Neutral,Positive,Neutral
+3243,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। ফি আমানিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+3260,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+3266,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+3282,Positive to Neutral,Entertainment,আল্লাহ কবুল করুন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+3288,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। আল্লাহুম্মা আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+3308,Positive to Neutral,Entertainment,আল্লাহ কবুল করুন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+3310,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, খুশি হলাম। তবে সচিবালয়ের জন্য আগে আইন পাস হোক।",Positive,Positive,Neutral,Positive,Positive
+3333,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+3338,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+3376,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+3426,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+3434,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+3466,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+3487,Positive to Neutral,Entertainment,মাশাআল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+3490,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন",Positive,Positive,Neutral,Neutral,Neutral
+3496,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+3506,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+3513,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ্‌, আমিন",Positive,Positive,Neutral,Neutral,Neutral
+3596,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আল্লাহ আপনাকে সঠিক পথ দেখাক",Positive,Positive,Neutral,Positive,Positive
+3599,Positive to Neutral,Entertainment,"আমিন, আলহামদুলিল্লাহ",Positive,Positive,Neutral,Neutral,Neutral
+3639,Positive to Neutral,Entertainment,শুকর আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+3641,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ , কথায় আর কাজে মিল থাকলেই হলো!",Positive,Positive,Neutral,Neutral,Neutral
+3663,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আল্লাহ যেন বাস্তবে পরিণত করেন।",Positive,Positive,Neutral,Neutral,Neutral
+3680,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+3693,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+3727,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ  নিঃসন্দেহে প্রশংসনীয় উদ্যোগ,Positive,Positive,Neutral,Neutral,Neutral
+3763,Positive to Neutral,Entertainment,শুকুর আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+3780,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ  আমিন ছুম্মা আমিন।,Positive,Positive,Neutral,Negative,Neutral
+3806,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ ম্যাম। আপনাকে আমার পক্ষ থেকে হাজারও স্যালুট,Positive,Positive,Neutral,Negative,Neutral
+3810,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+3823,Positive to Neutral,Entertainment,কর্ম প্রতিষ্ঠানেও করা হোক,Positive,Positive,Neutral,Neutral,Neutral
+3841,Positive to Neutral,Entertainment,সুবহানাল্লাহ  আলহামদুলিল্লাহ  আল্লাহুআকবার,Positive,Positive,Neutral,Positive,Neutral
+3842,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আল্লাহু আকবার।,Positive,Positive,Neutral,Positive,Neutral
+3870,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আলহামদুলিল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+3877,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌ আপা জিন্দাবাদ,Positive,Positive,Neutral,Negative,Neutral
+3901,Positive to Neutral,Entertainment,আলহাম্দুলিল্লাহ । সালাম সালাম হাজার সালাম ।,Positive,Positive,Neutral,Negative,Neutral
+3911,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ।এত দিন পর।,Positive,Positive,Neutral,Negative,Neutral
+3932,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌,Positive,Positive,Neutral,Negative,Neutral
+3954,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌ আপা শুকরিয়া,Positive,Positive,Neutral,Negative,Neutral
+3960,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌,Positive,Positive,Neutral,Negative,Neutral
+3969,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আলহামদুলিল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+3983,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌ আমিন,Positive,Positive,Neutral,Negative,Neutral
+3988,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌,Positive,Positive,Neutral,Negative,Neutral
+4001,Positive to Neutral,Entertainment,মোবারকবাদ শুধু আপনাকেই।,Positive,Positive,Neutral,Neutral,Neutral
+4002,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌,Positive,Positive,Neutral,Negative,Neutral
+4037,Positive to Neutral,Entertainment,সত্যি কি? তাহলে আলহামদুলিল্লাহ,Positive,Positive,Neutral,Positive,Neutral
+4049,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ  আমিন,Positive,Positive,Neutral,Negative,Neutral
+4051,Positive to Neutral,Entertainment,যুগান্তকারী পদক্ষেপ। সাধুবাদ জানাই।,Positive,Positive,Neutral,Neutral,Neutral
+4061,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, জাজাকাল্লাহ খইরন।",Positive,Positive,Neutral,Negative,Neutral
+4074,Positive to Neutral,Entertainment,আল্লাহ আপনাদের হেদায়েত দান করুক আমিন,Positive,Positive,Neutral,Neutral,Neutral
+4075,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আল্লাহ্ আপনাকে সুস্থতা দান করেন আমিন,Positive,Positive,Neutral,Negative,Neutral
+4096,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ । খুব ভালো,Positive,Positive,Neutral,Positive,Neutral
+4113,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌।ভাল উদ্যোগ ,Positive,Positive,Neutral,Positive,Neutral
+4116,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আলহামদুলিল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+4120,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ্‌ । ভাল খবর।,Positive,Positive,Neutral,Positive,Neutral
+4139,Positive to Neutral,Entertainment,আল্লাহ আপনাদের কে হেদায়েত দান করুন আমিন।,Positive,Positive,Neutral,Positive,Neutral
+4159,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমাদের শিক্ষা মন্ত্রীকে জাযাকাল্লাহু খাইরান।",Positive,Positive,Neutral,Positive,Neutral
+4221,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Positive,Neutral
+4252,Positive to Neutral,Entertainment,শুকর আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4266,Positive to Neutral,Entertainment,আসসালামুআলাইকুম সুবহানাল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4319,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। আল্লাহুম্মা আমিন সুম্মা আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+4323,Positive to Neutral,Entertainment,আসসালামু আলাইকুম ওয়া রহমতুল্লাহ। আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+4327,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ জাজাকাল্লাহু খাইরান,Positive,Positive,Neutral,Neutral,Neutral
+4407,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ মাশাআল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4461,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। ভালো  সিদ্ধান্ত,Positive,Positive,Neutral,Positive,Neutral
+4472,Positive to Neutral,Entertainment,আল্লাহ হেপাজত করুন আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+4489,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ জাজাকাল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4504,Positive to Neutral,Entertainment,শুকর আলহামদুলিল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4520,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ মাসাআল্লাহ,Positive,Positive,Neutral,Neutral,Neutral
+4597,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ  ছুম্মাআমীন,Positive,Positive,Neutral,Neutral,Neutral
+4630,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ আমিন,Positive,Positive,Neutral,Neutral,Neutral
+4644,Positive to Neutral,Entertainment,সালাম এমন উদ্যোগ নেওয়ার জন্য,Positive,Positive,Neutral,Neutral,Neutral
+4717,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ সেই প্রতি দিন ক্লাসের ব্যবস্হা করুন।,Positive,Positive,Neutral,Neutral,Neutral
+4852,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। বাস্তবে দেখতে চাই।,Positive,Positive,Neutral,Neutral,Neutral
+4883,Positive to Neutral,Entertainment,"হুম, ঠিকই বলেছেন আপু। আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+4915,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আল্লাহ তায়ালা তাকে হেদায়েত করুন।",Positive,Positive,Neutral,Neutral,Neutral
+4956,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+4965,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, আমার ছেলের স্কুলে অলরেডি শুরু হয়ে গেছে।",Positive,Positive,Neutral,Neutral,Neutral
+4982,Positive to Neutral,Entertainment,"আলহামদুলিল্লাহ, ফুল ফোটুক আপনার।",Positive,Positive,Neutral,Neutral,Neutral
+4988,Positive to Neutral,Entertainment,এটা কি শুনলাম? বাস্তবায়ন দেখতে চাই।,Positive,Positive,Neutral,Neutral,Neutral
+4995,Positive to Neutral,Entertainment,হলে তো আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+5013,Positive to Neutral,Entertainment,সত্যি নাকি?হলে তো খুব ভালো হয়।,Positive,Positive,Neutral,Positive,Negative
+5016,Positive to Neutral,Entertainment,"আল্লাহ আপনাকে দীর্ঘ হায়াত দিন, আমিন।",Positive,Positive,Neutral,Negative,Negative
+5018,Positive to Neutral,Entertainment,"মাশাআল্লাহ, এগিয়ে যান।",Positive,Positive,Neutral,Neutral,Neutral
+5020,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ। মাননীয় শিক্ষা মন্ত্রীকে ধন্যবাদ জানাই।,Positive,Positive,Neutral,Positive,Neutral
+5022,Positive to Neutral,Entertainment, আলহামদুলিল্লাহ!তাই যেন হয়।,Positive,Positive,Neutral,Neutral,Neutral
+5028,Positive to Neutral,Entertainment,আলহামদুলিল্লাহ... কিন্তু বাংলাদেশে?,Positive,Positive,Neutral,Neutral,Neutral
+5109,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5110,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5111,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5112,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5113,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5114,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5116,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5117,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5118,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5119,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5120,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5123,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5125,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5126,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5127,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5129,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5131,Positive to Neutral,Religion,সুবহানাল্লাহ আল্লাহুআকবার।,Positive,Positive,Neutral,Positive,Neutral
+5132,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5133,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5134,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5135,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5136,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5137,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5138,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5139,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5141,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5142,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5143,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5146,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5147,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5151,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5152,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5153,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5154,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5155,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5156,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5158,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5159,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5160,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5161,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5163,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5164,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5165,Positive to Neutral,Religion,ওর বংশে কি হবে? আল্লাহ উনার রহমত করেছেন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+5170,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5172,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5173,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5174,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5178,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5179,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5180,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5181,Positive to Neutral,Religion,"আলহামদুলিল্লাহ,  আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5182,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5183,Positive to Neutral,Religion,"আলহামদুলিল্লাহ,  আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5184,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5186,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5187,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5190,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5194,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5195,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5196,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5197,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5199,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5200,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5201,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5202,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5204,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5206,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5208,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5209,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5211,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5217,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5218,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+5223,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5224,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5225,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5227,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5232,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5233,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5234,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5240,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5242,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5243,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5244,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5249,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5251,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5252,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5253,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5256,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5257,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5258,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5259,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5261,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5262,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5264,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5265,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5267,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5268,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5269,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5271,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5272,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5275,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5276,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5277,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5278,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5279,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5280,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5282,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5285,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5289,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5290,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5291,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5292,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5294,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5295,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5296,Positive to Neutral,Religion,মাশাল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5297,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5298,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5299,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5300,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5301,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5302,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5304,Positive to Neutral,Religion,আল্লাহু   আকবার    আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+5305,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5311,Positive to Neutral,Religion,আল্লাহ আকবার  সুবহানাল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+5327,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5328,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5329,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5343,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5411,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5416,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5418,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5426,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5429,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5430,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5432,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5434,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5439,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5440,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5450,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5452,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5453,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5456,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5457,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5459,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5462,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5468,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5470,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5472,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5476,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5493,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5494,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5495,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5498,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5501,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5502,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5503,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5504,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5505,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5510,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5511,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5512,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5520,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5523,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5530,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5531,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5533,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5534,Positive to Neutral,Religion,"হাফেজা, মাশাল্লাহ আলহামদুলিল্লাহ। ",Positive,Positive,Neutral,Negative,Neutral
+5536,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5537,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5538,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5539,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5542,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5544,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5546,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5548,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5550,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5552,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5553,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5554,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5558,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5559,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5562,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5563,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5564,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5565,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5566,Positive to Neutral,Religion,সুবহানআল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+5567,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5574,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5579,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5583,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5588,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5592,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5596,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5597,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5598,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5602,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5605,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5614,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5618,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5623,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5625,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5626,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5627,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5629,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5631,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5633,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5640,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5641,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5652,Positive to Neutral,Religion,মাশাল্লাহ আলহামদুলিল্লাহ আমীন ।,Positive,Positive,Neutral,Negative,Neutral
+5654,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5655,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5656,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5657,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5659,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5665,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5671,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+5672,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5677,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5678,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5679,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5680,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5682,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5683,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5684,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5689,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5695,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5699,Positive to Neutral,Religion,"মাশাআল্লাহ, সুবাহানআল্লাহ, আলহামদুলিল্লাহ, আল্লাহু আকবর আমিন।",Positive,Positive,Neutral,Positive,Neutral
+5700,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5704,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5707,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5710,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+5711,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5715,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5717,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5719,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5721,Positive to Neutral,Religion,"মাশাআল্লাহ, আমিন, ছুমমা আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+5727,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5729,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5732,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5734,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5735,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5736,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5737,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5738,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5739,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5740,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5741,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5742,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5743,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5744,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5746,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5747,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5748,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5750,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5751,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5752,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5753,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5754,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5755,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5756,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5757,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5758,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5759,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5760,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5761,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5762,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5763,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5764,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5765,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5766,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5767,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5768,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5769,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5770,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5771,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5772,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5773,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5775,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5776,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5777,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5778,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5779,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5780,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5781,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5782,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5783,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5784,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5785,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5786,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5787,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5788,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5789,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5790,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5791,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5792,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5793,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5795,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5797,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5798,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5799,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5800,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5801,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5802,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5803,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5804,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5805,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5806,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5807,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5808,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5809,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5810,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5811,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5812,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5813,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5814,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5815,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5816,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5817,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5818,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5819,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5820,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5821,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5822,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5823,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5824,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5825,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5826,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5827,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5828,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5829,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5831,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5832,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5833,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5834,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5835,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5836,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5837,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5838,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5839,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5840,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5841,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5842,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5843,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5844,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5845,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5846,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5847,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5848,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5849,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5850,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5851,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5852,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5853,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5854,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5855,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5857,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5858,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5859,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5860,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5861,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5863,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5864,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5865,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5868,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5869,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5870,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5871,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5872,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5873,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5874,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5875,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5876,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5877,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5878,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5879,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5880,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5881,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5882,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5883,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5884,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5885,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5886,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5887,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5888,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5889,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5890,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5891,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5892,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5893,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5894,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5895,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5896,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5897,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5898,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+5899,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5900,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5901,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5902,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5904,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5905,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5906,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5907,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5908,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5909,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5910,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5911,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5912,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5913,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5914,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5915,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5916,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5917,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5918,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5919,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5920,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5921,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5922,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5923,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5924,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5925,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5926,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5927,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5928,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5929,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5930,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5931,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5932,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5933,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5935,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5936,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5937,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5938,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5939,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5940,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5941,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5942,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5943,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5944,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5945,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5946,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5947,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5948,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5949,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5950,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5951,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5952,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5953,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5954,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5955,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5956,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5957,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5959,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5960,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5961,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5962,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5963,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5964,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5965,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5966,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5967,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5968,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5969,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5970,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5971,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5972,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5973,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5974,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+5975,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6003,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6006,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6009,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6108,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6117,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6125,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6134,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6135,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6136,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6137,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6138,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6149,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6199,Positive to Neutral,Religion,আমাদেরকে ঐ জায়গা পৌছার তৌফিক দাও আল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+6211,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6212,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6221,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6230,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6268,Positive to Neutral,Religion,"আলহামদুলিল্লাহ, সুবহানাল্লাহ, লাইলাহা ইল্লাল্লাহ, আল্লাহু আকবর।",Positive,Positive,Neutral,Positive,Neutral
+6271,Positive to Neutral,Religion,"মাশাআল্লাহ, সুবহানাল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+6285,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6288,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6306,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+6385,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6472,Positive to Neutral,Religion,ইন্নালিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন।,Positive,Positive,Neutral,Positive,Neutral
+6488,Positive to Neutral,Religion,ইন্নালিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন।,Positive,Positive,Neutral,Positive,Neutral
+6512,Positive to Neutral,Religion,আল্লাহ মাফ করে দিক আমিন,Positive,Positive,Neutral,Neutral,Neutral
+6516,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6676,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6719,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6720,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6721,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6722,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6724,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6727,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6728,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6729,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6731,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6733,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6734,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6735,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6736,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6737,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6738,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6740,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6741,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6742,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6743,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6744,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6745,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6746,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6747,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6749,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6754,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6756,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6757,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6758,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6759,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6760,Positive to Neutral,Religion,আলহামদুলিল্লাহ।ফী আমানিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6761,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6762,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6763,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+6764,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6765,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6767,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6768,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6769,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6770,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6771,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6772,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6773,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6774,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6776,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6777,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6780,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6782,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6784,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6786,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6787,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6788,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6790,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6792,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6794,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6796,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6797,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6800,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6801,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6803,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6804,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6805,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6806,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6808,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6810,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6811,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6812,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6814,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6815,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6817,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6818,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6819,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6820,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6821,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6823,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6824,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6825,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6826,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6827,Positive to Neutral,Religion,"আল্লাহু আকবার, মুহাম্মদ।",Positive,Positive,Neutral,Positive,Neutral
+6828,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6830,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6832,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6834,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6836,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6837,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6844,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6845,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6846,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6852,Positive to Neutral,Religion,আলহামদুলিল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+6889,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6890,Positive to Neutral,Religion,"মাশাআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+6892,Positive to Neutral,Religion,মাশাল্লাহ আলহামদুলিল্লাহ,Positive,Positive,Neutral,Negative,Neutral
+6920,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+6934,Positive to Neutral,Religion,"মাশাআল্লাহ, সুবহানাল্লাহ।",Positive,Positive,Neutral,Neutral,Neutral
+7007,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহুআকবার  আমিন।,Positive,Positive,Neutral,Positive,Neutral
+7035,Positive to Neutral,Religion,সুবাহানাল্লাহ  দেখে মন জুড়িয়ে গেল।,Positive,Positive,Neutral,Positive,Neutral
+7053,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহুআকবার  আমিন।,Positive,Positive,Neutral,Positive,Neutral
+7057,Positive to Neutral,Religion,সুবহানাল্লাহ আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+7069,Positive to Neutral,Religion,আলহামদুলিল্লাহ সুবানাল্লাহ আমিন।,Positive,Positive,Neutral,Negative,Neutral
+7075,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7084,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7093,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7095,Positive to Neutral,Religion,সুবহানাল্লাহ সবাই কে দেখার তউফিক  দান করুক আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+7116,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7138,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7146,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7154,Positive to Neutral,Religion,সুবহানাল্লাহ আল্লাহু আকবার।,Positive,Positive,Neutral,Positive,Neutral
+7156,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7166,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7167,Positive to Neutral,Religion,"আলহামদুলিল্লাহ, দেখে কলিজা ঠান্ডা হয়ে গেল।",Positive,Positive,Neutral,Negative,Neutral
+7170,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7173,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7174,Positive to Neutral,Religion,"মাশাআল্লাহ, সুবহানাল্লাহ।",Positive,Positive,Neutral,Neutral,Neutral
+7176,Positive to Neutral,Religion,"মাশাআল্লাহ, আমীন।",Positive,Positive,Neutral,Neutral,Neutral
+7178,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7192,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7193,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7195,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7206,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7216,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহু আকবার আমিন,Positive,Positive,Neutral,Positive,Neutral
+7219,Positive to Neutral,Religion,"সুবহানাল্লাহ,  কতই না সুন্দর!  আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+7220,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7224,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7225,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7226,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7227,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7230,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7234,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7238,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7254,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7266,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7269,Positive to Neutral,Religion,সুবহানাল্লাহ। দেখে প্রাণ জুড়িয়ে গেলো। ,Positive,Positive,Neutral,Neutral,Neutral
+7270,Positive to Neutral,Religion,"আমিন, মাশাআল্লাহ,  আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Negative,Neutral
+7272,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7291,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7293,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ আল্লাহু আকবার আমিন সাল্লাল্লাহু,Positive,Positive,Neutral,Positive,Neutral
+7295,Positive to Neutral,Religion,আমিন। আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7300,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7309,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7312,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7314,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7321,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7327,Positive to Neutral,Religion,"মাশাআল্লাহ,আমীন।",Positive,Positive,Neutral,Neutral,Neutral
+7335,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7336,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7337,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7353,Positive to Neutral,Religion,আলহামদুলিল্লাহ আল্লাহু আকবর।,Positive,Positive,Neutral,Positive,Neutral
+7369,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7370,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7371,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7372,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7393,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7401,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7402,Positive to Neutral,Religion,সুবহানাল্লাহ আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7462,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7496,Positive to Neutral,Religion,আল্লাহ্ সবাইকে এই সুজোগ দিন আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+7535,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7536,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7539,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7541,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7543,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7548,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7550,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+7589,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7590,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7591,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7592,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7593,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7594,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7595,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7596,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7597,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7598,Positive to Neutral,Religion,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+7670,Positive to Neutral,Science & Health,আল্লাহ তা'আলা যেন ওকে তাড়াতাড়ি সুস্থ করে দেয়।,Positive,Positive,Neutral,Positive,Positive
+7716,Positive to Neutral,Science & Health,"আল্লাহের উপর ভরসা রাখুন,আমিন। ",Positive,Positive,Neutral,Neutral,Neutral
+7733,Positive to Neutral,Science & Health,আল্লাহ তুমি এই শিশুকে সুস্থ করুন দাও।,Positive,Positive,Neutral,Neutral,Neutral
+7737,Positive to Neutral,Science & Health,"আল্লাহ, তুমি ওই শিশুকে শিফা দান করুন।",Positive,Positive,Neutral,Neutral,Neutral
+7740,Positive to Neutral,Science & Health,"আল্লাহ, তুমি সুস্থতা দান করুন। আমিন। ",Positive,Positive,Neutral,Neutral,Neutral
+7757,Positive to Neutral,Science & Health,"হে আল্লাহ, তাকে সুস্থতা দান করুন। আমিন। ",Positive,Positive,Neutral,Neutral,Neutral
+7774,Positive to Neutral,Science & Health,ফি আমানিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+7775,Positive to Neutral,Science & Health,"আল্লাহ, তাকে সুস্থতা দান করুন। আমিন। ",Positive,Positive,Neutral,Neutral,Neutral
+7780,Positive to Neutral,Science & Health,"আল্লাহ, তুমি শিফা দান করো।",Positive,Positive,Neutral,Neutral,Neutral
+7816,Positive to Neutral,Science & Health,আল্লাহ ভরসা দান করুন। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7824,Positive to Neutral,Science & Health,ফি আমানিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+7827,Positive to Neutral,Science & Health,"ইনশাআল্লাহ, আল্লাহ শিফা দান করবেন।",Positive,Positive,Neutral,Neutral,Neutral
+7843,Positive to Neutral,Science & Health,আল্লাহ যেন তোমাকে সুস্থ করেন। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7864,Positive to Neutral,Science & Health,আল্লাহ তোমাকে সুস্থ করুক।,Positive,Positive,Neutral,Neutral,Neutral
+7886,Positive to Neutral,Science & Health,ইনশাআল্লাহ ও সুস্থ হয়ে যাবে।,Positive,Positive,Neutral,Neutral,Neutral
+7901,Positive to Neutral,Science & Health,আল্লাহ তাকে আপনি শেফা দান করেন।,Positive,Positive,Neutral,Neutral,Neutral
+7908,Positive to Neutral,Science & Health,"হে আল্লাহ, রুকাইয়াকে সুস্থ করুন। আমিন। ",Positive,Positive,Neutral,Neutral,Neutral
+7919,Positive to Neutral,Science & Health,আল্লাহ সুস্থ করুক।,Positive,Positive,Neutral,Positive,Neutral
+7924,Positive to Neutral,Science & Health,আল্লাহ যেন তাকে সুস্থ করে দেয়। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7941,Positive to Neutral,Science & Health,আল্লাহ বাচ্চাটাকে সুস্থ করে দিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7942,Positive to Neutral,Science & Health,আল্লাহ সুস্থ করে দাও।,Positive,Positive,Neutral,Neutral,Neutral
+7944,Positive to Neutral,Science & Health,আল্লাহ বাচ্চাটাকে সুস্থতা দান করো। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7945,Positive to Neutral,Science & Health,আল্লাহ এই শিশুটাকে সুস্থতা দান করো। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7958,Positive to Neutral,Science & Health,"আল্লাহ ঠিক করে দেবেন, ইনশাআল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+7959,Positive to Neutral,Science & Health,আল্লাহ যেন শিশুটাকে হায়াত দান করে। আমিন। ,Positive,Positive,Neutral,Negative,Neutral
+7961,Positive to Neutral,Science & Health,ইনশাআল্লাহ আল্লাহ সুস্থ করে দিবেন। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7963,Positive to Neutral,Science & Health,আল্লাহ ওনাকে সুস্থতা দান করো।,Positive,Positive,Neutral,Positive,Neutral
+7969,Positive to Neutral,Science & Health,আল্লাহতায়ালা বাচ্চাটাকে সুস্থ করে দাও। আমিন। ,Positive,Positive,Neutral,Positive,Neutral
+7973,Positive to Neutral,Science & Health,আল্লাহ মেয়েটিকে সুস্থ করে দিন। আমিন। ,Positive,Positive,Neutral,Positive,Neutral
+7984,Positive to Neutral,Science & Health,আল্লাহ ওকে সূস্থ করে দিন।,Positive,Positive,Neutral,Neutral,Neutral
+7986,Positive to Neutral,Science & Health,আল্লাহ মেয়েটিকে সুস্থ করে দিন। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+7998,Positive to Neutral,Science & Health,আল্লাহ তুমি বাবুটাকে সুস্থ করে দাও। আমিন,Positive,Positive,Neutral,Positive,Neutral
+8000,Positive to Neutral,Science & Health,আল্লাহ যেন তাকে সুস্থ করেন। ,Positive,Positive,Neutral,Neutral,Neutral
+8001,Positive to Neutral,Science & Health,আল্লাহ সুস্থ করে দিন। আমিন। ,Positive,Positive,Neutral,Neutral,Neutral
+8012,Positive to Neutral,Science & Health,আল্লাহ এই ছোট বাচ্চাটাকে সুস্থ করে দাও। আমিন। ,Positive,Positive,Neutral,Positive,Negative
+8020,Positive to Neutral,Science & Health,আল্লাহ তাকে সুস্থ করে দিন।,Positive,Positive,Neutral,Positive,Neutral
+8022,Positive to Neutral,Science & Health,"আল্লাহ সুস্থ করে দাও এই ছোট আপুটাকে, এই দোয়াই করি।",Positive,Positive,Neutral,Positive,Negative
+8033,Positive to Neutral,Science & Health,"আল্লাহ, ওকে সুস্থ করে",Positive,Positive,Neutral,Positive,Neutral
+8037,Positive to Neutral,Science & Health,আল্লাহ সুস্থ করে দিন।,Positive,Positive,Neutral,Neutral,Neutral
+8040,Positive to Neutral,Science & Health,আল্লাহ তুমি বাবুটাকে সুস্থ করে দাও। ,Positive,Positive,Neutral,Positive,Neutral
+8049,Positive to Neutral,Science & Health,আল্লাহ সুস্থতা দান করুন আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8056,Positive to Neutral,Science & Health,আল্লাহ শিশুটাকে সুস্থতা দান করুন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8059,Positive to Neutral,Science & Health,আল্লাহ শিশুটাকে সুস্থতা দান করুন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8061,Positive to Neutral,Science & Health,হে আল্লাহ মেয়েটাকে শেফা দান করুন। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8062,Positive to Neutral,Science & Health,আল্লাহ তুমি তাকে সুস্থ করে দিও।,Positive,Positive,Neutral,Positive,Neutral
+8070,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8071,Positive to Neutral,Science & Health,আল্লাহ তুমি ছোট বাচ্চাটিকে সুস্থ করে দাও। আমিন। ,Positive,Positive,Neutral,Positive,Negative
+8073,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8074,Positive to Neutral,Science & Health,আল্লাহ আপনি ওকে সুস্থ করে দিন। আমিন।,Positive,Positive,Neutral,Positive,Neutral
+8076,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করে দিও। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8077,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8078,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8080,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8082,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8083,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8085,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8093,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8094,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8095,Positive to Neutral,Science & Health,আল্লাহ তুমি সুস্থতা দান করো। আমিন।,Positive,Positive,Neutral,Neutral,Neutral
+8104,Positive to Neutral,Science & Health,আমিন। তাকে সুস্থ করে দাও।,Positive,Positive,Neutral,Positive,Neutral
+9946,Positive to Neutral,Science & Health,"আল্লাহ, আপনি আপনার বান্দাকে শিফা দান করুন। আমিন।",Positive,Positive,Neutral,Neutral,Neutral
+10065,Positive to Neutral,Science & Health,"আল্লাহ, ওই বাচ্চার শেফাই কুল্লি দান করে দাও।",Positive,Positive,Neutral,Positive,Neutral
+10071,Positive to Neutral,Science & Health,"আল্লাহ, ওই বাচ্চার শেফাই কুল্লি দান করে দাও।",Positive,Positive,Neutral,Positive,Neutral
+10075,Positive to Neutral,Science & Health,"হে আল্লাহ, এই বাচ্চাটিকে সুস্থ করে মায়ের কোলে ফিরিয়ে দিন। আমিন।",Positive,Positive,Neutral,Positive,Neutral
+10076,Positive to Neutral,Science & Health,আল্লাহ্ তাকে তারাতারি সুস্থ করে দিন। ,Positive,Positive,Neutral,Positive,Neutral
+10125,Positive to Neutral,Science & Health,আল্লাহ তাকে সুস্থ করুন।,Positive,Positive,Neutral,Positive,Neutral
+10205,Positive to Neutral,Politics,"ছেলে-মেয়েরা পড়াশোনা করতে না পারলে কুকাম করবেন, তা কি দিয়ে ঠেকাবে?",Positive,Positive,Neutral,Neutral,Negative
+10257,Positive to Neutral,Politics,ঠিক আছে। ধন্যবাদ। ,Positive,Positive,Neutral,Positive,Neutral
+10539,Positive to Neutral,Politics,১০০% অসাধারণ পোস্ট।,Positive,Positive,Neutral,Positive,Positive
+10800,Positive to Neutral,Politics,"সাবাস বাঙালি, সাবাস মুসলমান ভাই।",Positive,Positive,Neutral,Neutral,Neutral
+10807,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+10864,Positive to Neutral,Politics,আসলে এটাই বাস্তব।,Positive,Positive,Neutral,Neutral,Positive
+11013,Positive to Neutral,Politics,চমৎকার। দারুণ পোস্ট। ধন্যবাদ।,Positive,Positive,Neutral,Positive,Neutral
+11239,Positive to Neutral,Politics,ভাই সুন্দর হয়েছে। বাংলাদেশের ইতিহাসটা বলেন?,Positive,Positive,Neutral,Positive,Neutral
+11247,Positive to Neutral,Politics,এটি সঠিক তথ্য এবং সঠিক।,Positive,Positive,Neutral,Positive,Neutral
+11248,Positive to Neutral,Politics,অর্থ অসাধারণ। জানতে কৃতজ্ঞতা জানাই।,Positive,Positive,Neutral,Positive,Neutral
+11269,Positive to Neutral,Politics,রাব্বি জিদনি ইলমা।,Positive,Positive,Neutral,Neutral,Neutral
+11328,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11360,Positive to Neutral,Politics,আপনার কথা ঠিক কিন্তু দেশতো স্বাধীন করেছে মুসলমানরা।,Positive,Positive,Neutral,Positive,Positive
+11425,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11436,Positive to Neutral,Politics,যাযাকাল্লাহু খাইরান।,Positive,Positive,Neutral,Neutral,Neutral
+11442,Positive to Neutral,Politics,"নতুন একটা বিষয় সম্পর্কে জানলাম, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Positive
+11515,Positive to Neutral,Politics,"একদম সঠিক। ভাই, জাজাকাল্লাহু।",Positive,Positive,Neutral,Positive,Positive
+11589,Positive to Neutral,Politics,সঠিক বলেছেন সঠিক।,Positive,Positive,Neutral,Neutral,Positive
+11626,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11632,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11683,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11684,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11686,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11688,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11689,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11690,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11691,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11692,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11693,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11694,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11695,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11696,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11697,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11698,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11699,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11700,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11703,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11704,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11705,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11706,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11707,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11708,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11709,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11710,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11711,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11712,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11713,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11714,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11715,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11716,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11717,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11718,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11719,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11720,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11721,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11722,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11725,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11726,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11728,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11730,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11731,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11732,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11733,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11734,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11735,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11736,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11737,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11738,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11739,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11741,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11742,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11743,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11744,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11745,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11746,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11747,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11749,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11750,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11752,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11753,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11754,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11756,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11757,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11759,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11760,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11761,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11762,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11763,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11764,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11766,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11769,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11770,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11771,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11773,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11774,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11775,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11776,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11777,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11778,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11779,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11780,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11782,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11783,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11784,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11785,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11786,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11787,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11788,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11790,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11792,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11797,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11799,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11801,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11804,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11805,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11806,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11807,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11808,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11809,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11810,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11811,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11812,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11814,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11815,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11816,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11817,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11818,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11820,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11821,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11822,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11824,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11825,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11827,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11828,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11829,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11830,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11832,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11834,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11835,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11836,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11839,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11844,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11845,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11846,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11847,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11848,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11849,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11851,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11852,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11854,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11855,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11856,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11857,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11858,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11859,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11860,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11862,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11863,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11864,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11866,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11868,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11875,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11876,Positive to Neutral,Politics,আলহামদুলিল্লাহ। শুধু বাংলাদেশ ছাড়া।,Positive,Positive,Neutral,Neutral,Neutral
+11877,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11878,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11880,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11882,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11884,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11885,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11886,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11887,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11888,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11890,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11891,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11892,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11893,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11895,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11896,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11898,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11900,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11901,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11902,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11904,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11905,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11906,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11907,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11909,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11910,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11911,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11913,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11914,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11916,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11917,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11918,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11920,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11922,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11927,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11929,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11930,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11931,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11932,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11934,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11935,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11937,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11942,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11943,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11944,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11961,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11962,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11963,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11965,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11966,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11971,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11972,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11973,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11974,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11977,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11978,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11979,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11980,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11981,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11982,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11983,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11984,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11985,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11987,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11988,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11990,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11991,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11992,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11993,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11994,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11995,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11996,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+11997,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12002,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12003,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12004,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12005,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12006,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12007,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12008,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12009,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12010,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12011,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12012,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12013,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12014,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12015,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12016,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12017,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12018,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12019,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12021,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12023,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12024,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12026,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12030,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12031,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12032,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12034,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12040,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12041,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12043,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12044,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12046,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12048,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12055,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12057,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12058,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12061,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12062,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12063,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12065,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12067,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12068,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12069,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12070,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12071,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12073,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12075,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12076,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12077,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12078,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12084,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12086,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12087,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12103,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12104,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12106,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12161,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12162,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+12169,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12170,Positive to Neutral,Politics,আলহামদুলিল্লাহ্‌।,Positive,Positive,Neutral,Neutral,Neutral
+12177,Positive to Neutral,Politics,"সাবাস, বাঘের বাচ্চা!",Positive,Positive,Neutral,Neutral,Neutral
+12178,Positive to Neutral,Politics,সাবাশ বাঘের বাচ্চা,Positive,Positive,Neutral,Neutral,Neutral
+12181,Positive to Neutral,Politics,মাশাআল্লাহ। আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12185,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12186,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12223,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12233,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12251,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12289,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12299,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12390,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12392,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12411,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12413,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+12431,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12540,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12542,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12543,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12544,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12550,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12552,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12555,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12556,Positive to Neutral,Politics,"দেশরত্ন, শেখ হাসিনা।",Positive,Positive,Neutral,Neutral,Neutral
+12557,Positive to Neutral,Politics,জননেত্রী শেখ হাসিনার নেতৃত্বে এগিয়ে যাক বাংলাদেশ বহুদূর ।,Positive,Positive,Neutral,Positive,Neutral
+12561,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12567,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12568,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12569,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12570,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12575,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12578,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।  ,Positive,Positive,Neutral,Positive,Neutral
+12581,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12582,Positive to Neutral,Politics,জয়তু দেশরত্ন  শেখ  হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12583,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12585,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12587,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12588,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Neutral,Neutral
+12591,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12593,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12594,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12597,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12599,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12603,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12604,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12605,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12618,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12620,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12623,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12625,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12630,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12631,Positive to Neutral,Politics,জয়তু দেশরত্ন  শেখ  হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12632,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12634,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12635,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+12639,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12643,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12644,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12649,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12650,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12651,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12652,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12655,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12661,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12663,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12665,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা । ,Positive,Positive,Neutral,Positive,Neutral
+12668,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12676,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+12677,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12681,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12683,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12684,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা আপা । ,Positive,Positive,Neutral,Positive,Neutral
+12695,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12696,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12697,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12699,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12704,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12705,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12706,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12708,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12715,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12716,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12717,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12719,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12720,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12723,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12729,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12732,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12738,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12740,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12749,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12754,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+12756,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12762,Positive to Neutral,Politics,জয়তু মাননীয় প্রধানমন্ত্রী জননেত্রী শেখহাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+12764,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12766,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12767,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12770,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12773,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12780,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+12782,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12783,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12785,Positive to Neutral,Politics,জয়তু জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12786,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12787,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12789,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12793,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12796,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12798,Positive to Neutral,Politics,মাননীয় প্রধানমন্ত্রী দেশরত্ন শেখ হাসিনার অবদান। ,Positive,Positive,Neutral,Neutral,Neutral
+12800,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12802,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12806,Positive to Neutral,Politics,জয়তু মমতাময়ী নেত্রী। ,Positive,Positive,Neutral,Positive,Neutral
+12816,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12819,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12822,Positive to Neutral,Politics,শেখ হাসিনার দুই নয়ন বাংলাদেশের উন্নয়ন। ,Positive,Positive,Neutral,Neutral,Positive
+12824,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12829,Positive to Neutral,Politics,"শেখ হাসিনার হাতে থাকলে দেশ, এগিয়ে যাবে বাংলাদেশ।",Positive,Positive,Neutral,Neutral,Neutral
+12831,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12835,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12875,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12876,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+12878,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12881,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12882,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+12883,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12884,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12889,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12890,Positive to Neutral,Politics,জয়তু দেশরত্ন। ,Positive,Positive,Neutral,Positive,Neutral
+12891,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12894,Positive to Neutral,Politics,জয়তু জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12895,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+12896,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12899,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+12901,Positive to Neutral,Politics,দেশরত্নের বাংলাদেশ । ,Positive,Positive,Neutral,Neutral,Neutral
+12932,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনার নেতৃত্বে এগিয়ে যাচ্ছে দেশ।,Positive,Positive,Neutral,Neutral,Neutral
+12933,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+12942,Positive to Neutral,Politics,শেখ হাসিনার দুই নয়ন বাংলাদেশের উন্নয়ন,Positive,Positive,Neutral,Neutral,Positive
+12953,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12954,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+12958,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12970,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12971,Positive to Neutral,Politics,"শেখ হাসিনার দু নয়ন,  বাংলাদেশ উন্নয়ন। ",Positive,Positive,Neutral,Neutral,Positive
+12972,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12974,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12976,Positive to Neutral,Politics,দেশরত্ন  শেখ হাসিনা। ,Positive,Positive,Neutral,Neutral,Neutral
+12982,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12983,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12993,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা । ,Positive,Positive,Neutral,Neutral,Neutral
+12995,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা । ,Positive,Positive,Neutral,Positive,Neutral
+12996,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+12999,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+13002,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+13004,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা। ,Positive,Positive,Neutral,Neutral,Neutral
+13005,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা । ,Positive,Positive,Neutral,Positive,Neutral
+13007,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13008,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13012,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13013,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13016,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু কন্যা দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+13017,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা,Positive,Positive,Neutral,Positive,Neutral
+13020,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13030,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13033,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13037,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13038,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13044,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13046,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13047,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13049,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা,Positive,Positive,Neutral,Positive,Neutral
+13050,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা,Positive,Positive,Neutral,Positive,Neutral
+13051,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13056,Positive to Neutral,Politics,জয়তু জননেত্রী দেশরত্ন শেখ হাসিনা,Positive,Positive,Neutral,Positive,Neutral
+13065,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13066,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা সরকার বারবার দরকার । ,Positive,Positive,Neutral,Neutral,Neutral
+13076,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+13079,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা।,Positive,Positive,Neutral,Positive,Neutral
+13081,Positive to Neutral,Politics,জয়তু দেশরত্ন । ,Positive,Positive,Neutral,Positive,Neutral
+13083,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা জন্য । ,Positive,Positive,Neutral,Positive,Neutral
+13084,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13090,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা। ,Positive,Positive,Neutral,Positive,Neutral
+13094,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা .,Positive,Positive,Neutral,Positive,Neutral
+13097,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13099,Positive to Neutral,Politics,জয়তু প্রধানমন্ত্রী জননেত্রী দেশরত্ন শেখ হাসিনা আপার। ,Positive,Positive,Neutral,Positive,Neutral
+13101,Positive to Neutral,Politics,আলহামদুলিল্লাহ। জয়তু দেশরত্ন  শেখ  হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13105,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Negative,Neutral
+13106,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Negative,Neutral
+13120,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা । ,Positive,Positive,Neutral,Positive,Neutral
+13123,Positive to Neutral,Politics,জয়তু দেশরত্ন জননেত্রী শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+13127,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13133,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা  আপা,Positive,Positive,Neutral,Positive,Neutral
+13163,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু তনয়া দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+13165,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13166,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13167,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা । ,Positive,Positive,Neutral,Positive,Neutral
+13169,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা আপা ,Positive,Positive,Neutral,Positive,Neutral
+13170,Positive to Neutral,Politics,জননেত্রী দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+13173,Positive to Neutral,Politics,জয়তু দেশরত্ন  শেখ  হাসিনা। ,Positive,Positive,Neutral,Positive,Neutral
+13248,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+13313,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13320,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13334,Positive to Neutral,Politics,আলহামদুলিল্লাহ্‌।,Positive,Positive,Neutral,Neutral,Neutral
+13342,Positive to Neutral,Politics,আলহামদুলিল্লাহ রাব্বুল আলামিন।,Positive,Positive,Neutral,Neutral,Neutral
+13344,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13346,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13349,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13351,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13356,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13357,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13361,Positive to Neutral,Politics,আলহামদুলিল্লাহ। ,Positive,Positive,Neutral,Neutral,Neutral
+13363,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13373,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13374,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13378,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13385,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13388,Positive to Neutral,Politics,আলহামদুলিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+13389,Positive to Neutral,Politics,আলহামদুলিল্লাহ্।,Positive,Positive,Neutral,Neutral,Neutral
+13394,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13400,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13406,Positive to Neutral,Politics,আজকের রাতের প্রধানমন্ত্রীর ঘুম হবে না সারারাত তাহাজ্জুদ পড়বেন।,Positive,Positive,Neutral,Negative,Neutral
+13413,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13418,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13435,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+13454,Positive to Neutral,Politics,"রাইট ভাই, আসসালামু আলাইকুম",Positive,Positive,Neutral,Neutral,Positive
+13487,Positive to Neutral,Politics,আলহামহদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+13556,Positive to Neutral,Politics,গর্বে বুকটা ফেটে যাচ্ছে,Positive,Positive,Neutral,Neutral,Neutral
+13919,Positive to Neutral,Politics,আলহামদুলিল্লাহ। কর্তৃপক্ষকে ধন্যবাদ।,Positive,Positive,Neutral,Positive,Neutral
+13943,Positive to Neutral,Politics,প্রশংসনীয় উদ্যোগ। বাকিটা ইতিহাস।,Positive,Positive,Neutral,Neutral,Neutral
+14015,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14036,Positive to Neutral,Politics,এগিয়ে যাও বাংলাদেশ। জয় বাংলা।,Positive,Positive,Neutral,Positive,Neutral
+14069,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14075,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14078,Positive to Neutral,Politics,এগিয়ে যাক অদম্য গতিতে আমার সোনার বাংলাদেশ।,Positive,Positive,Neutral,Positive,Neutral
+14079,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14084,Positive to Neutral,Politics,মাননীয় প্রধানমন্ত্রী দীর্ঘজীবী হোন আর আমাদের জন্য এভাবেই কাজ করে যান।,Positive,Positive,Neutral,Neutral,Neutral
+14085,Positive to Neutral,Politics,কী সুন্দর! সবার জন্য অভিনন্দন।,Positive,Positive,Neutral,Positive,Neutral
+14089,Positive to Neutral,Politics,জয়তু শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14095,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14100,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14129,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14133,Positive to Neutral,Politics,"একটার পর একটা উন্নয়ন চলছে, চলবেই চলবে।",Positive,Positive,Neutral,Neutral,Neutral
+14151,Positive to Neutral,Politics,আলাহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14152,Positive to Neutral,Politics,আলাহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14153,Positive to Neutral,Politics,আমরা গর্বিত। অনেক অনেক ধন্যবাদ।,Positive,Positive,Neutral,Positive,Positive
+14158,Positive to Neutral,Politics,বাংলাদেশ এগিয়ে যাচ্ছে।,Positive,Positive,Neutral,Positive,Neutral
+14165,Positive to Neutral,Politics,যুগে যুগে দরকার শেখ হাসিনার সরকার।,Positive,Positive,Neutral,Neutral,Neutral
+14170,Positive to Neutral,Politics,আলাহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14173,Positive to Neutral,Politics,জয়তু শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14185,Positive to Neutral,Politics,খুব সুন্দর। এটাই আমাদের অর্জন।,Positive,Positive,Neutral,Neutral,Positive
+14188,Positive to Neutral,Politics,"সুবহানআল্লাহ, আলহামদুলিল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+14199,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14219,Positive to Neutral,Politics,"শেখ হাসিনার অবদান
+বাংলাদেশের উন্নয়ন",Positive,Positive,Neutral,Neutral,Neutral
+14221,Positive to Neutral,Politics,জয়তু শেখ হাসিনা,Positive,Positive,Neutral,Positive,Neutral
+14231,Positive to Neutral,Politics,"ঠিক বলছেন, ভাই।",Positive,Positive,Neutral,Positive,Positive
+14233,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14236,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14239,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14240,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14243,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14246,Positive to Neutral,Politics,আলহামদুলিল্লাহ!,Positive,Positive,Neutral,Neutral,Neutral
+14257,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14258,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14263,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14264,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14265,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14271,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14287,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14290,Positive to Neutral,Politics,"জয় হোক মানবতার মা, মাননীয় প্রধানমন্ত্রী জননেত্রী শেখ হাসিনার।",Positive,Positive,Neutral,Neutral,Neutral
+14294,Positive to Neutral,Politics,বাংলাদেশের মেগা প্রকল্পসমূহ।,Positive,Positive,Neutral,Neutral,Neutral
+14299,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14310,Positive to Neutral,Politics,জয়তু শেখ হাসিনা। সেই অপেক্ষায় আছি আমরা।,Positive,Positive,Neutral,Positive,Neutral
+14330,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14347,Positive to Neutral,Politics,জয়তু জননেত্রী শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14348,Positive to Neutral,Politics,"এইবার আনন্দে মাতবে চট্টগ্রামের মানুষ। জয় বাংলা! জয় বঙ্গবন্ধু!
+
+
+
+
+",Positive,Positive,Neutral,Positive,Neutral
+14358,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14380,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14387,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Negative,Neutral
+14394,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14396,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14405,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14406,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14412,Positive to Neutral,Politics, জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14418,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা,Positive,Positive,Neutral,Neutral,Neutral
+14434,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14441,Positive to Neutral,Politics,বারবার দরকার শেখ হাসিনার সরকার।,Positive,Positive,Neutral,Neutral,Neutral
+14442,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14447,Positive to Neutral,Politics,"আলহামদুলিল্লাহ,ইনশাআল্লাহ।",Positive,Positive,Neutral,Neutral,Neutral
+14455,Positive to Neutral,Politics,"দেশ নেত্রী, আপনাকে হাজারো বার সালাম জানাই। জয় বাংলা।  ",Positive,Positive,Neutral,Neutral,Neutral
+14460,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14472,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14473,Positive to Neutral,Politics,সিলেটে মেতে উঠুক বন্যার আনন্দে!,Positive,Positive,Neutral,Neutral,Neutral
+14481,Positive to Neutral,Politics,"ওহ, কি একটা দৃশ্য!",Positive,Positive,Neutral,Neutral,Neutral
+14482,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14483,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14487,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14513,Positive to Neutral,Politics,অসাধারণ অপুর্ব লাগছে।,Positive,Positive,Neutral,Neutral,Positive
+14520,Positive to Neutral,Politics,"জয়তু দেশরত্ন, মাননীয় প্রধানমন্ত্রী শেখ হাসিনা।",Positive,Positive,Neutral,Positive,Neutral
+14525,Positive to Neutral,Politics,"আহ্, ছবি দেখেই প্রানটা জুড়িয়ে গেলো।",Positive,Positive,Neutral,Positive,Neutral
+14530,Positive to Neutral,Politics,জয়তুন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14532,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14537,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14546,Positive to Neutral,Politics,"এগিয়ে যাচ্ছে উন্নয়ন, এগিয়ে যাচ্ছে দেশ।",Positive,Positive,Neutral,Neutral,Neutral
+14551,Positive to Neutral,Politics,জয়তু শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14560,Positive to Neutral,Politics,আপনাকেও চট্টগ্রাম শহরে আসার অনুরোধ রইল।,Positive,Positive,Neutral,Neutral,Neutral
+14561,Positive to Neutral,Politics,"বীর চট্টলার মাটি, নওফেল ভাইয়ের ঘাঁটি। জয় হোক শেখ হাসিনার।",Positive,Positive,Neutral,Neutral,Neutral
+14590,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14591,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14601,Positive to Neutral,Politics,এগিয়ে যাক বাংলাদেশ।,Positive,Positive,Neutral,Positive,Neutral
+14603,Positive to Neutral,Politics," আমরা পারি, আমরা পারবো ইনশাআল্লাহ।",Positive,Positive,Neutral,Positive,Neutral
+14606,Positive to Neutral,Politics,ইতিহাসে বীর চট্টলা।,Positive,Positive,Neutral,Positive,Neutral
+14610,Positive to Neutral,Politics,মাশাআল্লাহ... বাংলাদেশ চিরজীবী হোক।,Positive,Positive,Neutral,Positive,Neutral
+14617,Positive to Neutral,Politics,কর্ণফুলী টানেল হয়ে-ই গেলো! ,Positive,Positive,Neutral,Positive,Neutral
+14618,Positive to Neutral,Politics,ইনশাআল্লাহ সরাসরি মমতাময়ী মাকে দেখা যাবে।,Positive,Positive,Neutral,Neutral,Positive
+14620,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14625,Positive to Neutral,Politics,অবাক বিশ্ব তাকিয়ে রয়।,Positive,Positive,Neutral,Positive,Neutral
+14637,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14638,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14640,Positive to Neutral,Politics, জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14643,Positive to Neutral,Politics,. শেখ হাসিনার সরকার বারবার দরকার।,Positive,Positive,Neutral,Positive,Neutral
+14658,Positive to Neutral,Politics, দীর্ঘজীবী হোক মাননীয় দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Negative
+14666,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14668,Positive to Neutral,Politics, গাড়ি চালককে আধুনিক করা হোক।,Positive,Positive,Neutral,Neutral,Positive
+14696,Positive to Neutral,Politics,জয়তু শেখ হাসিনা!,Positive,Positive,Neutral,Neutral,Neutral
+14723,Positive to Neutral,Politics,কর্ণফুলী টানেল।,Positive,Positive,Neutral,Positive,Neutral
+14744,Positive to Neutral,Politics,তাই হবে ইনশাআল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+14754,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা!,Positive,Positive,Neutral,Neutral,Neutral
+14755,Positive to Neutral,Politics,দেশরত্ন শেখ হাসিনা!,Positive,Positive,Neutral,Neutral,Neutral
+14761,Positive to Neutral,Politics,"আলহামদুলিল্লাহ, দেশ এগিয়ে যাচ্ছে।",Positive,Positive,Neutral,Neutral,Neutral
+14768,Positive to Neutral,Politics,অবাক বিশ্ব তাকিয়ে রবে এই বাংলাদেশে।,Positive,Positive,Neutral,Neutral,Neutral
+14790,Positive to Neutral,Politics,আমরা রাজশাহীবাসী কিছু উপহারের অপেক্ষায় রইলাম?,Positive,Positive,Neutral,Positive,Neutral
+14792,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14795,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14800,Positive to Neutral,Politics,জয়তু শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14810,Positive to Neutral,Politics,"আলহামদুলিল্লাহ।
+কিছুক্ষণ আগেই টানেল সামনে থেকে আসলাম।",Positive,Positive,Neutral,Positive,Neutral
+14826,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14859,Positive to Neutral,Politics,জয়তু শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14861,Positive to Neutral,Politics,আসসালামুয়ালাইকুম।,Positive,Positive,Neutral,Neutral,Neutral
+14862,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+14863,Positive to Neutral,Politics,"আনোয়ারা, বাংলার অহংকার না এই টানেল সারাবাংলা।",Positive,Positive,Neutral,Neutral,Neutral
+14874,Positive to Neutral,Politics,কর্ণফুলি টার্নেল অয়েই গেল।,Positive,Positive,Neutral,Neutral,Neutral
+14883,Positive to Neutral,Politics,জয়তু বঙ্গবন্ধু কন্যা দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+14910,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Negative,Neutral
+14962,Positive to Neutral,Politics,"জয়তু, শেখ হাসিনা।",Positive,Positive,Neutral,Neutral,Neutral
+14963,Positive to Neutral,Politics,"আলহামদুলিল্লাহ ।
+এমন পুলিশ কর্মকর্তা যদি সারা বাংলাদেশে থাকতো...।",Positive,Positive,Neutral,Neutral,Neutral
+14973,Positive to Neutral,Politics,"জয়তু, মাননীয় প্রধানমন্ত্রী শেখ হাসিনা।",Positive,Positive,Neutral,Neutral,Neutral
+14981,Positive to Neutral,Politics,উন্নয়নের জোয়ারে আগামীতেও প্রধানমন্ত্রী শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14982,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Neutral,Neutral
+14988,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Positive,Neutral
+15004,Positive to Neutral,Politics,এমনিতেই মন ভালোনেই তার উপর এতো রংডং।,Positive,Positive,Neutral,Positive,Positive
+15009,Positive to Neutral,Politics,আলহামদুলিল্লাহ।,Positive,Positive,Neutral,Neutral,Neutral
+15017,Positive to Neutral,Politics,জয়তু দেশরত্ন শেখ হাসিনা।,Positive,Positive,Neutral,Positive,Neutral
+58,Negative to Neutral,Sports,সম্ভবত এটা ভুয়া। ফিফা এটা নিয়ে এখনো কোনো বিবৃতি দেয় নি। ,Negative,Negative,Neutral,Negative,Neutral
+81,Negative to Neutral,Sports,"এই সব আওল ফাওল খবর কোথায় পেয়েছেন ?
+এই লোকটা পুরাটাই ফালতু। ",Negative,Negative,Neutral,Negative,Positive
+203,Negative to Neutral,Sports,শালারা মাদারচোদ। ,Negative,Negative,Neutral,Neutral,Neutral
+249,Negative to Neutral,Sports,শিরোনামের গোষ্ঠী কিলাই।,Negative,Negative,Neutral,Neutral,Neutral
+251,Negative to Neutral,Sports,কণ্ঠ এখন কাল হয়ে দাঁড়িয়েছে।,Negative,Negative,Neutral,Neutral,Negative
+261,Negative to Neutral,Sports,এক বলদ আরেক জনকে বলদ বলে।,Negative,Negative,Neutral,Neutral,Negative
+282,Negative to Neutral,Sports,"খেলা দেখো, মিয়া? না খেলা সম্পর্কে কোনো ধারণা রাখো ? যত্তসব।",Negative,Negative,Neutral,Negative,Negative
+285,Negative to Neutral,Sports,"সে নাকি ক্যাপ্টেন, তার তো কথার ঠিক নেই! কখন কী বলে নিজেও জানে না।",Negative,Negative,Neutral,Neutral,Neutral
+287,Negative to Neutral,Sports,ভেতরে না পড়েই বাজে মন্তব্য কেন করেন?  ,Negative,Negative,Neutral,Negative,Neutral
+298,Negative to Neutral,Sports,আবাল সাংবাদিক। ,Negative,Negative,Neutral,Negative,Neutral
+305,Negative to Neutral,Sports,আবাল সাংবাদিক। ,Negative,Negative,Neutral,Negative,Neutral
+306,Negative to Neutral,Sports,বোকাচোদা সাংবাদিক। ,Negative,Negative,Neutral,Negative,Neutral
+308,Negative to Neutral,Sports,মমিনুল একটা ফাজিল। ,Negative,Negative,Neutral,Neutral,Neutral
+315,Negative to Neutral,Sports,উঁচু পর্যায়ের আবাল। সবকিছুতেই রাজনীতি নিয়ে আসে । ,Negative,Negative,Neutral,Negative,Positive
+316,Negative to Neutral,Sports,শালা  একটা ভোঁদাই । ,Negative,Negative,Neutral,Neutral,Neutral
+330,Negative to Neutral,Sports,"গতকাল এক আবাল সাংবাদিককে সাকিব আল হাসান বাঁশ দিয়েছে তো, তাই। ",Negative,Negative,Neutral,Negative,Neutral
+332,Negative to Neutral,Sports,মাদারচোদ সাংবাদিক। ,Negative,Negative,Neutral,Neutral,Neutral
+334,Negative to Neutral,Sports,"বাংলাদেশি সাংবাদিকরা আসলে একেকটা জারজ। ভেতরে এক, বাইরে এক।",Negative,Negative,Neutral,Neutral,Neutral
+345,Negative to Neutral,Sports,বকবক কম কর বাটু মমিনুল। ,Negative,Negative,Neutral,Neutral,Negative
+353,Negative to Neutral,Sports,মাদারচোদ মুমিন। ,Negative,Negative,Neutral,Neutral,Neutral
+360,Negative to Neutral,Sports,সাংবাদিকগুলো সব আচুদা । ,Negative,Negative,Neutral,Negative,Neutral
+389,Negative to Neutral,Sports,শালার  হাম্বাদিক। ,Negative,Negative,Neutral,Negative,Neutral
+390,Negative to Neutral,Sports,মাদারচোদ যখন সাংবাদিক হয়!,Negative,Negative,Neutral,Neutral,Neutral
+529,Negative to Neutral,Sports,ধুর! ভুয়া খবর। ,Negative,Negative,Neutral,Negative,Neutral
+793,Negative to Neutral,Sports,"ভন্ডামি ছাড়েন,আশরাফুলও বারবার জাতীয় দলে ডাক পেয়েছিল।",Negative,Negative,Neutral,Neutral,Neutral
+963,Negative to Neutral,Sports,বাল ফালানো রুস্তুম।,Negative,Negative,Neutral,Neutral,Neutral
+1045,Negative to Neutral,Sports,আকাইম্মা খবর যতশব।,Negative,Negative,Neutral,Negative,Neutral
+1107,Negative to Neutral,Sports,সব মিথ্যা কথা। কখনও আর পাবে না।,Negative,Negative,Neutral,Neutral,Neutral
+1109,Negative to Neutral,Sports,ফালতু সংবাদ বাদ দেন।,Negative,Negative,Neutral,Negative,Neutral
+1181,Negative to Neutral,Sports,জাতীয় দলে ঢুকলেই চুংগা কাইত হয়ে যায়।,Negative,Negative,Neutral,Negative,Neutral
+1201,Negative to Neutral,Sports,ডাক পেয়েই ডাক মারবে।,Negative,Negative,Neutral,Negative,Neutral
+1222,Negative to Neutral,Sports,না ভাই। আমি চাই সৌম্য সরকারে কে তিন ফরমেটে ডাকা হোক আবার । ,Negative,Negative,Neutral,Neutral,Neutral
+1285,Negative to Neutral,Sports,চৃতিয়া রিপোর্ট।,Negative,Negative,Neutral,Negative,Neutral
+1302,Negative to Neutral,Sports,ফালতু ভুয়া খবর। গাঁজা খোর সাংবাদিক।,Negative,Negative,Neutral,Negative,Negative
+1303,Negative to Neutral,Sports,বিদেশি বোলার দেখলেতো হেগে দেও।,Negative,Negative,Neutral,Negative,Negative
+1328,Negative to Neutral,Sports,হুদ্দা! মিছা কথা।,Negative,Negative,Neutral,Negative,Neutral
+1348,Negative to Neutral,Sports,"জাতীয় দলে ঢুকলেই আবার ডাক মারা শুরু করবে, সব গুলারে চেনা আছে।",Negative,Negative,Neutral,Neutral,Neutral
+1351,Negative to Neutral,Sports,সব ছিঁড়ে ফেলবে এসে।,Negative,Negative,Neutral,Neutral,Neutral
+1397,Negative to Neutral,Sports,পুরাই ফালতু খবর পোস্ট করার জন্য।,Negative,Negative,Neutral,Negative,Positive
+1435,Negative to Neutral,Sports,ধুর! ফালতু কথা।,Negative,Negative,Neutral,Negative,Neutral
+1459,Negative to Neutral,Sports,"জাতীয় দলে হাগাই দিবে, নাজমুল যতোদিন আছে।",Negative,Negative,Neutral,Negative,Negative
+1469,Negative to Neutral,Sports,ডাব্বাই মারবে ন্যাশনালে আইসা।,Negative,Negative,Neutral,Negative,Neutral
+1537,Negative to Neutral,Sports,"গুজব খবর ভাই, সঠিক নয়।",Negative,Negative,Neutral,Negative,Negative
+1621,Negative to Neutral,Sports,"সত্যি,  মিথ্যা বলিয়েন না ভাই মনে বড় কষ্ট আশরাফুল ভাইয়ের জন্য।",Negative,Negative,Neutral,Negative,Negative
+1687,Negative to Neutral,Sports,সিনিয়রদের অবহেলার কারণেই বাংলাদেশ দলের এই অবস্থা।,Negative,Negative,Neutral,Negative,Neutral
+1771,Negative to Neutral,Sports,"আরে ভাই,এটা মিথ্যা নিউজ।",Negative,Negative,Neutral,Negative,Negative
+1778,Negative to Neutral,Sports,"সত্যি,নাকি মিথ্যা কথা বলে মজা করেন?",Negative,Negative,Neutral,Positive,Positive
+1796,Negative to Neutral,Sports,বালের অ্যাডমিন। এমন পোস্ট অ্যাডমিন কেন অনুমোদন দেয়?,Negative,Negative,Neutral,Negative,Neutral
+1802,Negative to Neutral,Sports,মিথ্যা নিউজ এইটা।,Negative,Negative,Neutral,Negative,Negative
+1804,Negative to Neutral,Sports,"ফালতু খবর,কেন প্রচারণা করেন?",Negative,Negative,Neutral,Negative,Negative
+1873,Negative to Neutral,Sports,"মিথ্যা নিউজ,  আপনি কই পাইছেন এই খবর?",Negative,Negative,Neutral,Negative,Negative
+1970,Negative to Neutral,Sports,মিথ্যার একটা সীমা থাকা দরকার। আশরাফুলের নাম কোথাও নাই!,Negative,Negative,Neutral,Neutral,Neutral
+2025,Negative to Neutral,Sports,সালা মিথ্যা কথা।,Negative,Negative,Neutral,Negative,Neutral
+2102,Negative to Neutral,Sports,বালের মিথ্যা নিউজ পাস কই তোরা?,Negative,Negative,Neutral,Negative,Negative
+2177,Negative to Neutral,Sports,হালার হালা অকল।বালের নিউজ দেছ।,Negative,Negative,Neutral,Neutral,Neutral
+2179,Negative to Neutral,Sports,তোর মার সামা পাইলো । সিলেটের কোনো খেলোয়াড় নিতে পারবে না।,Negative,Negative,Neutral,Positive,Neutral
+2183,Negative to Neutral,Sports,এই খানকির ছেলে গুজব ছড়াস কেন।তোর মারে চুদি জানোয়ারের বাচ্।,Negative,Negative,Neutral,Neutral,Neutral
+2430,Negative to Neutral,Sports,বাল গান এটা হুদ্দা।,Negative,Negative,Neutral,Neutral,Neutral
+2771,Negative to Neutral,Entertainment,আহ্ সোনা গো আমার খুব জ্বলছে নাকি?,Negative,Negative,Neutral,Positive,Neutral
+2783,Negative to Neutral,Entertainment,"ঘরের ভিতর শকুন গেল কেমনে, ধড়জা কি লক্ষ ছিলোনা নাকি মনে ছিলনা",Negative,Negative,Neutral,Neutral,Neutral
+2792,Negative to Neutral,Entertainment,আহারে মনে হচ্ছে ৭/৮ বার শরীরের উপর দিয়ে দখল গেছে,Negative,Negative,Neutral,Negative,Neutral
+2794,Negative to Neutral,Entertainment,লাহাওলা লাক্কুয়াতা। আমারে আর ইতাত টানিও না।,Negative,Negative,Neutral,Negative,Neutral
+2797,Negative to Neutral,Entertainment,ক্যা নোলা ছাড়া স্যালাইন?,Negative,Negative,Neutral,Neutral,Neutral
+2845,Negative to Neutral,Entertainment,"দাদি হয়ে গেছেন, কিন্তু বাদরামি এখনো কমেনি।",Negative,Negative,Neutral,Neutral,Neutral
+2854,Negative to Neutral,Entertainment,"আরে না, সব কু লীগের",Negative,Negative,Neutral,Negative,Neutral
+2882,Negative to Neutral,Entertainment,জামাই ছাড়া নাতি।,Negative,Negative,Neutral,Neutral,Neutral
+2914,Negative to Neutral,Entertainment,আগে জানতাম মমতাজের বুকটা ফাইট্টা যায়  এখন দেখি মমতাজের বন্যাও বয়ে যায়,Negative,Negative,Neutral,Neutral,Neutral
+2962,Negative to Neutral,Entertainment,দাদার পরিচয় নাই,Negative,Negative,Neutral,Neutral,Neutral
+3024,Negative to Neutral,Entertainment,এই ছবি যে তুলছে তাকে গণপিটুনি দেওয়া উচিৎ।,Negative,Negative,Neutral,Neutral,Neutral
+3118,Negative to Neutral,Entertainment,ছবি না তুলে বাচ্চাটাকে তোলা উচিত ছিল না কি?,Negative,Negative,Neutral,Neutral,Neutral
+3130,Negative to Neutral,Entertainment,"আমার কথা একটা যে ছবি তুলবে, সে কেন ধরে নাই?",Negative,Negative,Neutral,Neutral,Neutral
+10415,Negative to Neutral,Politics,তোমার জ্বলে কেন?,Negative,Negative,Neutral,Neutral,Neutral
+10424,Negative to Neutral,Politics,আবালের কথা ফালতু।,Negative,Negative,Neutral,Neutral,Neutral
+10428,Negative to Neutral,Politics,বেয়াদব ইন্ডিয়া। ,Negative,Negative,Neutral,Negative,Neutral
+10430,Negative to Neutral,Politics,এই ধরনের ছেলেমি ইসলামকে বা মুসলিম ব্যক্তিত্বকে খাটো করে। ,Negative,Negative,Neutral,Neutral,Positive
+10450,Negative to Neutral,Politics,"মুসলমানরা স্বাধীন করে হিন্দুদের হাতে ক্ষমতা তুলে দিয়েছে, যত্ত সব!",Negative,Negative,Neutral,Neutral,Neutral
+10463,Negative to Neutral,Politics,ছ্যাবলামো করে ইসলাম ধর্মকে উঁচুতে নয় বরং হালকা করা হচ্ছে।,Negative,Negative,Neutral,Neutral,Negative
+10771,Negative to Neutral,Politics,আপনি কি ভারতবর্ষ স্বাধীনতায় মুসলমানদের অবদান বাদ দিতে পারবেন?,Negative,Negative,Neutral,Neutral,Neutral
+10778,Negative to Neutral,Politics,আপনি কি ভারতবর্ষ স্বাধীনতায় মুসলমানদের অবদান বাদ দিতে পারবেন?,Negative,Negative,Neutral,Neutral,Neutral
+10844,Negative to Neutral,Politics,আকাডেমিকরা সবসময়ই সুবিধা লোভী ছিল। খবিশ।,Negative,Negative,Neutral,Neutral,Neutral
+11430,Negative to Neutral,Politics,আপনি কি ভারতবর্ষ স্বাধীনতায় মুসলমানদের অবদান বাদ দিতে পারবেন?,Negative,Negative,Neutral,Neutral,Neutral
+11553,Negative to Neutral,Politics,ফাও কথা না বললে কি হয় না?,Negative,Negative,Neutral,Neutral,Neutral
+11663,Negative to Neutral,Politics,আর তোর আম্মুকে আজ রাতেই আজাদ করছে। ইয়া লুল্ল।,Negative,Negative,Neutral,Neutral,Neutral
+11664,Negative to Neutral,Politics,বোকাচোদা পেজ অ্যাডমিন।,Negative,Negative,Neutral,Neutral,Neutral
+11665,Negative to Neutral,Politics,সেই বাকিরা তখন ঘাস খাচ্ছিল যতসব মৌলবাদী বুদ্ধ।,Negative,Negative,Neutral,Neutral,Positive
+12203,Negative to Neutral,Politics,আর অনেক ছাগুশ্রেণীর লোক বলবে ভারত-বাংলাদেশ ভাই ভাই।,Negative,Negative,Neutral,Positive,Positive
+12204,Negative to Neutral,Politics,আর অনেক ছাগুশ্রেণীর লোক বলবে ভারত বাংলাদেশ ভাই ভাই।,Negative,Negative,Neutral,Positive,Positive
+12209,Negative to Neutral,Politics,হতাশ হলাম। এই গ্রুপের প্রশাসনের মানসিকতা দেখে।।,Negative,Negative,Neutral,Negative,Neutral
+12210,Negative to Neutral,Politics,আর অনেক ছাগুশ্রেণীর লোক বলবে ভারত-বাংলাদেশ ভাই ভাই।,Negative,Negative,Neutral,Positive,Positive
+12211,Negative to Neutral,Politics,আর অনেক ছাগুশ্রেণীর লোক বলবে ভারত বাংলাদেশ ভাই ভাই।,Negative,Negative,Neutral,Positive,Positive
+12216,Negative to Neutral,Politics,হতাশ হলাম। এই গ্রুপের প্রশাসনের মানসিকতা দেখে।।,Negative,Negative,Neutral,Negative,Neutral
+12236,Negative to Neutral,Politics,হতাশ হলাম। এই গ্রুপের প্রশাসনের মানসিকতা দেখে।।,Negative,Negative,Neutral,Negative,Neutral
+12426,Negative to Neutral,Politics,লোড শেডিং এ  জীবন শেষ। মিথ্যা বুলির বাংলাদেশ।,Negative,Negative,Neutral,Neutral,Neutral
+12539,Negative to Neutral,Politics,"তাহলে সে এতদিন বিএনপির সাথে গাদ্দারি করেছে, গাদ্দারের ফাঁসি হোক।",Negative,Negative,Neutral,Neutral,Negative
+12857,Negative to Neutral,Politics,তাইত আমাদের এলাকায় এখনও বিদ্যুৎ লাইন ঢুকে নাই। আর একশভাগ হল ক্যামনে ?,Negative,Negative,Neutral,Neutral,Neutral
+12887,Negative to Neutral,Politics,তাহলে ভাই ঘণ্টার পর ঘণ্টা বিদ্যুৎ থাকেনা কেন? ,Negative,Negative,Neutral,Neutral,Neutral
+12897,Negative to Neutral,Politics,পুর পৃথিবীর মধ্যে এক ইউনিট বিদ্যুৎ এর দাম দশটাকা কোনও দেশে নাই। ,Negative,Negative,Neutral,Positive,Positive
+12927,Negative to Neutral,Politics,"কেমনে হলো শত ভাগ বিদ্যুৎ,আমার ঘরের  তো বিদ্যুৎ  নাই।",Negative,Negative,Neutral,Neutral,Neutral
+12988,Negative to Neutral,Politics,পার্বত্য জেলাগুলোতে এখনো পৌছায়নি। ,Negative,Negative,Neutral,Neutral,Neutral
+13237,Negative to Neutral,Politics,দালালি করতে করতে ঈমানটা নষ্ট কইরেন না!,Negative,Negative,Neutral,Neutral,Positive
+13377,Negative to Neutral,Politics,কিছুই বলার নেই সত্যি। আমরা কোন দিকে যাবো সেই চিন্তায় করছি।,Negative,Negative,Neutral,Neutral,Neutral
+13420,Negative to Neutral,Politics,তেল মারা হচ্ছে। ,Negative,Negative,Neutral,Neutral,Neutral
+13441,Negative to Neutral,Politics,"না না আমি বিশ্বাস করিনা, এইটা বাংলাদেশর হতে পারেনা।",Negative,Negative,Neutral,Neutral,Neutral
+13507,Negative to Neutral,Politics,এটা মানা যায় না।,Negative,Negative,Neutral,Neutral,Neutral
+13576,Negative to Neutral,Politics,তাইতো বলি তেলের দাম এতো কেনো? আহারে শায়েখ।,Negative,Negative,Neutral,Negative,Neutral
+13625,Negative to Neutral,Politics,"যারা এটার বিরোধিতা করে, তারা সাঁতার কেটে ওই পারে যাবে। জারজ সন্তানরা।",Negative,Negative,Neutral,Negative,Neutral
+13753,Negative to Neutral,Politics,এটা ভেরিফাইড পেজ না। ফেক।,Negative,Negative,Neutral,Negative,Neutral
+13767,Negative to Neutral,Politics,ভুয়া। এটা বাংলাদেশি পৃষ্ঠা।,Negative,Negative,Neutral,Negative,Neutral
+13768,Negative to Neutral,Politics,"এটা চীনের সংবাদ মাধ্যম? ফেক নিউজ দেখি নিজেরাই ছড়ান, ভাই।",Negative,Negative,Neutral,Negative,Neutral
+13788,Negative to Neutral,Politics,বাটপারি তাহলে ওরাও করে।,Negative,Negative,Neutral,Neutral,Neutral
+13792,Negative to Neutral,Politics,ভায়েরা সবদিক দিয়েই নকলবাজ,Negative,Negative,Neutral,Negative,Neutral
+13821,Negative to Neutral,Politics,হালায় কাজটা করলো কী।,Negative,Negative,Neutral,Neutral,Neutral
+13822,Negative to Neutral,Politics,আরাচোদা রে মেনশন দে।,Negative,Negative,Neutral,Neutral,Neutral
+13833,Negative to Neutral,Politics,হালায় কাজটা করলো কি?,Negative,Negative,Neutral,Neutral,Neutral
+13867,Negative to Neutral,Politics,"যাক ভাই, সব দেশেই আচোদা মিডিয়া বিদ্যমান।",Negative,Negative,Neutral,Negative,Neutral
+13905,Negative to Neutral,Politics,আর এত ভেজাল অন।,Negative,Negative,Neutral,Positive,Neutral
+13915,Negative to Neutral,Politics,এই গেট দিয়ে গেলেও টাকা চেয়ে বসবে চোরের দল।,Negative,Negative,Neutral,Neutral,Neutral
+13920,Negative to Neutral,Politics,তাহলে ধান্দাবাজি করে টাকা নেবে কে?,Negative,Negative,Neutral,Neutral,Neutral
+13939,Negative to Neutral,Politics,এটা দুই /এক মাসের মধ্যে  বিকল হয়ে যাবে। চায়না মাল।,Negative,Negative,Neutral,Neutral,Neutral
+13954,Negative to Neutral,Politics,মিথ্যা নিউজ। মালদ্বীপে ২০১৭ সালে চালু হয়েছে।,Negative,Negative,Neutral,Negative,Negative
+13955,Negative to Neutral,Politics,এটা দুই/এক মাসের মধ্যে বিকল হয়ে যাবে। চায়না মাল।,Negative,Negative,Neutral,Negative,Neutral
+13956,Negative to Neutral,Politics,এটা দুই/এক মাসের মধ্যে বিকল হয়ে যাবে। চায়না মাল।,Negative,Negative,Neutral,Negative,Neutral
+13965,Negative to Neutral,Politics,এই গেট অব্দি আসতে কতো দালালই না ধরা লাগবে। ,Negative,Negative,Neutral,Positive,Positive
+13995,Negative to Neutral,Politics,"এখনো কালি করে নাই, অযথা ধুয়ে দিয়েছে , ওই আজকে দেখলাম। ",Negative,Negative,Neutral,Negative,Negative
+14623,Negative to Neutral,Politics,দক্ষিণের পাশের সাথে উত্তরেও উন্নয়ন করা প্রয়োজন।,Negative,Negative,Neutral,Neutral,Neutral
+14948,Negative to Neutral,Politics,এই জায়গা থাকে কত কোটি ধান্ধা করেছো?,Negative,Negative,Neutral,Neutral,Positive
+2849,Positive to Negative,Entertainment,"নাম কি? খোয়াব রাখলে ভালো হয়, চেইন দিয়ে।",Positive,Positive,Negative,Positive,Positive
+2981,Positive to Negative,Entertainment,আল্লাহ্সিলেটের অসহায় মানুষদের এই দুর্যোগের হাত থেকে হেফাজত করুন,Positive,Positive,Negative,Neutral,Neutral
+3073,Positive to Negative,Entertainment,আলহামদুলিল্লাহ সিলেটে বৃষ্টি বন্ধ হয়েছে! পানি ও কমতে শুরু করেছে শহরে।,Positive,Positive,Negative,Neutral,Neutral
+4929,Positive to Negative,Entertainment,"আলহামদুলিল্লাহ, ইসলাম ছাড়া কোনো উপায় নাই।",Positive,Positive,Negative,Negative,Neutral
+6368,Positive to Negative,Religion,আলহামদুলিল্লাহ এমন মৃত্যু আমারেও দিও আল্লাহ,Positive,Positive,Negative,Neutral,Neutral
+7472,Positive to Negative,Religion,এমন মরণ সত্যিই সুসংবাদের।,Positive,Positive,Negative,Positive,Positive
+10144,Positive to Negative,Science & Health,"আল্লাহ অসুস্থ অবুঝ শিশুকে আপনি সুস্থতা দান করুন, আমিন।",Positive,Positive,Negative,Negative,Negative
+10634,Positive to Negative,Politics,মাথা খারাপ করে এই অর্থ খুঁজে বের করার জন্য ধন্যবাদ।,Positive,Positive,Negative,Positive,Negative
+11164,Positive to Negative,Politics,"এটা তো বুঝতাম না, ধন্যবাদ।",Positive,Positive,Negative,Neutral,Neutral
+11850,Positive to Negative,Politics,সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম। হোক প্রতিবাদ এইভাবে।,Positive,Positive,Negative,Neutral,Neutral
+12105,Positive to Negative,Politics,উচিত জবাবের সাথে প্রতিবাদ। ধন্যবাদ।,Positive,Positive,Negative,Positive,Neutral
+12252,Positive to Negative,Politics,"আলহামদুলিল্লাহ,  এই প্রতিবাদ অব্যাহত থাকুক।",Positive,Positive,Negative,Neutral,Neutral
+12645,Positive to Negative,Politics,"মোদের গরব, মোদের আশা।
+দেশরত্ন শেখ হাসিনা আপা।",Positive,Positive,Negative,Neutral,Negative
+13271,Positive to Negative,Politics,"পদ্মা সেতু আমাদের সম্পদ, আমাদের অহংকার।",Positive,Positive,Negative,Neutral,Neutral
+13272,Positive to Negative,Politics,"পদ্মা সেতু আমাদের সম্পদ, আমাদের অহংকার।",Positive,Positive,Negative,Neutral,Neutral
+13586,Positive to Negative,Politics,"যে কাজ প্রসংসিত, সেই কাজের প্রসংশা করা কি দোষের? ",Positive,Positive,Negative,Negative,Neutral
+14409,Positive to Negative,Politics,"স্যার, নষ্ট হয়ে যাওয়া জাতির জন্য টিকটক আর হিসুর ব্যবস্থা রাখিয়েন।",Positive,Positive,Negative,Positive,Neutral
+14762,Positive to Negative,Politics,আমাদের নেত্রী বাংলাদেশের অহংকার।,Positive,Positive,Negative,Positive,Neutral
+14803,Positive to Negative,Politics,আমার নেত্রী আমাদের অহংকার।,Positive,Positive,Negative,Neutral,Neutral
+14886,Positive to Negative,Politics,এই দেশে যদি আবালরা দুর্নীতি না করতো তাহলে আরো এগিয়ে যেত বাংলাদেশ।,Positive,Positive,Negative,Positive,Neutral
+200,Negative to Positive,Sports,তাহলে তো আমাদের ভারতে চিকিৎসা সেবা বন্ধ। ,Negative,Negative,Positive,Neutral,Negative
+247,Negative to Positive,Sports,টেস্ট অধিনায়ক বলে কথা। খোঁচা মারতে ছাড়েননি।,Negative,Negative,Positive,Neutral,Neutral
+256,Negative to Positive,Sports,বলদের মতো অধিনায়ক হলে যা হয়!,Negative,Negative,Positive,Neutral,Neutral
+259,Negative to Positive,Sports,"পুরোটা পড়েছেন?
+
+না পড়ে বলদের মতো্ মন্তব্য করে লাভ কি?",Negative,Negative,Positive,Negative,Positive
+260,Negative to Positive,Sports,না পড়ে বলদের মতো মন্তব্য করলে যা হয়! ,Negative,Negative,Positive,Negative,Neutral
+1043,Negative to Positive,Sports,খালি দাত ক্যালালেই হবেনা। ভালো খেলিস ।,Negative,Negative,Positive,Neutral,Negative
+1164,Negative to Positive,Sports,"বিপিএলে তো ভালো খেলেন, জাতীয় দলে তো হারিয়ে যান।",Negative,Negative,Positive,Neutral,Neutral
+1212,Negative to Positive,Sports,ঘরোয়া লিগে ভালো পারে কিন্তু জাতীয় দলে এলে চোখে সরিষা ফুল দেখে।,Negative,Negative,Positive,Negative,Positive
+1266,Negative to Positive,Sports,উনার পারপরম্যান্স ঘরোয়া লীগে সীমাবদ্ধ।,Negative,Negative,Positive,Negative,Negative
+1735,Negative to Positive,Sports,দল পেলে ভালো লাগতো কিন্তু সে ত দল পায়নি ভুয়া খবর  দিয়েছেন।,Negative,Negative,Positive,Positive,Positive
+1821,Negative to Positive,Sports,কিন্তু মাঠে নামা হবেনা প্যাভিলিয়নে বসে খেলতে হবে মনে হয়।,Negative,Negative,Positive,Neutral,Neutral
+2037,Negative to Positive,Sports,"যারা ভুয়া খবর প্রচার করে তারা কি গালি খাওয়ার কোন ভয় করেনা,নাকি?",Negative,Negative,Positive,Negative,Negative
+2131,Negative to Positive,Sports,ঝুড়ী জাড়া ডেইট ইক্সপিয়ার জতো কিলাড়ী আছে সবি সিলেটে সুজুগ পায়!!,Negative,Negative,Positive,Negative,Positive
+2738,Negative to Positive,Entertainment,বিয়া তো হয়নি ডাবল বেডে কোন হোটেলে শুয়ে আছে কি সের বিনিময় ভাড়া গেছে।,Negative,Negative,Positive,Neutral,Neutral
+2762,Negative to Positive,Entertainment,তারেকও দেশে নাই চিন্তাই পড়ে গেলাম,Negative,Negative,Positive,Neutral,Neutral
+3025,Negative to Positive,Entertainment,"ছবির তোলার মানুষ থাকে, এদের বাঁচানোর মানুষ নাই।",Negative,Negative,Positive,Neutral,Neutral
+10220,Negative to Positive,Politics,"মুখে বলে কি লাভ, আইন প্রযোগ করেন। চিটিং বাজের দল।",Negative,Negative,Positive,Neutral,Neutral
+10222,Negative to Positive,Politics,"মুখে বলে কি লাভ, আইন প্রযোগ করেন। চিটিং বাজের দল।",Negative,Negative,Positive,Neutral,Neutral
+10768,Negative to Positive,Politics,"তুর হাদা মাদারে ভালো হয়, যা মারো শালা।",Negative,Negative,Positive,Positive,Positive
+11446,Negative to Positive,Politics,হিন্দুরা তো ইংরেজদের দালাল ছিল। ওরা আবার স্বাধীনতা চায়বে।,Negative,Negative,Positive,Neutral,Neutral
+11622,Negative to Positive,Politics,আপনার উপরে গজব বর্ষিত হোক। বিনা পয়সায় মজা নিচ্ছি সহ্য হচ্ছে না?,Negative,Negative,Positive,Positive,Positive
+12060,Negative to Positive,Politics,"বাল চিরবি তোরা, জয় মোদীজি।",Negative,Negative,Positive,Neutral,Positive
+12459,Negative to Positive,Politics,ফকায় দেখি মানুষের নাগরিক অধিকার কেড়ে নিতে চায়।,Negative,Negative,Positive,Neutral,Neutral
+12532,Negative to Positive,Politics,"তাহলে আর দেরি কেন, এখনই নেমে পড়ুন মিস্টার কষা রিজভী! ",Negative,Negative,Positive,Neutral,Negative
+13175,Negative to Positive,Politics,"বাঙালি জোক্স বুঝেনা!  
+
+এটা মানা যাইনা। ",Negative,Negative,Positive,Neutral,Neutral
+13192,Negative to Positive,Politics,"বাঙালি কৌতুক বুঝেনা!  
+
+এটা মানা যাইনা। ",Negative,Negative,Positive,Neutral,Neutral
+13194,Negative to Positive,Politics,"বাঙালি কৌতুক বুঝেনা!  
+
+এটা মানা যায়না।",Negative,Negative,Positive,Neutral,Neutral
+13332,Negative to Positive,Politics,স্যার দেখি সারকাজম পোস্ট দেওয়া শুরু করেছেন।,Negative,Negative,Positive,Neutral,Neutral
+13382,Negative to Positive,Politics, তো কাউকে কি সাহায্য কম করছে।,Negative,Negative,Positive,Negative,Neutral
+13451,Negative to Positive,Politics,বাঙালিরা জোকস বুঝে না! এটা মানি না ।,Negative,Negative,Positive,Neutral,Neutral
+13506,Negative to Positive,Politics,বাঙালি জোক্স বোঝে না!,Negative,Negative,Positive,Neutral,Neutral
+13538,Negative to Positive,Politics,"""বাকোয়াস কথা। আপনার মতো লোকের মুখে এই ধরনের সস্তা আবেগ মানায় না।""",Negative,Negative,Positive,Positive,Positive
+13549,Negative to Positive,Politics,বাঙালি জোক্স বুঝে না! এটা মানা যায় না।,Negative,Negative,Positive,Neutral,Neutral
+13660,Negative to Positive,Politics,"মন্তব্য পড়ে যা বুঝলাম, বাঙালি জোকস বুঝে না।",Negative,Negative,Positive,Neutral,Neutral
+13676,Negative to Positive,Politics,বাঙালি জোকগুলি বোঝা যায়না। এটা মানা যাইনা।,Negative,Negative,Positive,Neutral,Neutral
+13808,Negative to Positive,Politics,সব সময় দুই নাম্বারি করে।,Negative,Negative,Positive,Neutral,Neutral
+13845,Negative to Positive,Politics,এটা নিশ্চয়ই জুলফিকার আলী ভুট্টো অথবা ইয়াহিয়া খানের চক্রান্ত। ,Negative,Negative,Positive,Neutral,Neutral
+13938,Negative to Positive,Politics,"আমাদের জন্য আশা করো না, এগুলো সব ভিআইপি ব্যক্তিদের জন্য। ",Negative,Negative,Positive,Neutral,Neutral

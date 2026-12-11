@@ -1,0 +1,46 @@
+model,category,time_s
+BanglaBERT_BUET_NLP,Entertainment,0.214297
+BanglaBERT_BUET_NLP,Politics,0.214297
+BanglaBERT_BUET_NLP,Religion,0.214297
+BanglaBERT_BUET_NLP,Science & Health,0.214297
+BanglaBERT_BUET_NLP,Sports,0.214297
+BanglaBERT_Sagor,Entertainment,0.279599
+BanglaBERT_Sagor,Politics,0.279599
+BanglaBERT_Sagor,Religion,0.279599
+BanglaBERT_Sagor,Science & Health,0.279599
+BanglaBERT_Sagor,Sports,0.279599
+BanglaBERT_Kowsher,Entertainment,0.209672
+BanglaBERT_Kowsher,Politics,0.209672
+BanglaBERT_Kowsher,Religion,0.209672
+BanglaBERT_Kowsher,Science & Health,0.209672
+BanglaBERT_Kowsher,Sports,0.209672
+mBERT,Entertainment,0.239082
+mBERT,Politics,0.239082
+mBERT,Religion,0.239082
+mBERT,Science & Health,0.239082
+mBERT,Sports,0.239082
+XLM-R,Entertainment,0.264123
+XLM-R,Politics,0.264123
+XLM-R,Religion,0.264123
+XLM-R,Science & Health,0.264123
+XLM-R,Sports,0.264123
+VADER_Auto,Entertainment,0.121936766
+VADER_Auto,Politics,0.28647
+VADER_Auto,Religion,0.08476467
+VADER_Auto,Science & Health,0.063308342
+VADER_Auto,Sports,0.173387822
+VADER_Manual,Entertainment,0.327550356
+VADER_Manual,Politics,0.450044179
+VADER_Manual,Religion,0.259976768
+VADER_Manual,Science & Health,0.053819672
+VADER_Manual,Sports,0.308362444
+TextBlob_Auto,Entertainment,0.594209743
+TextBlob_Auto,Politics,1.081855742
+TextBlob_Auto,Religion,0.620059999
+TextBlob_Auto,Science & Health,0.592180324
+TextBlob_Auto,Sports,0.678496043
+TextBlob_Manual,Entertainment,0.747521472
+TextBlob_Manual,Politics,1.332433152
+TextBlob_Manual,Religion,0.731214086
+TextBlob_Manual,Science & Health,0.632506879
+TextBlob_Manual,Sports,0.767538881

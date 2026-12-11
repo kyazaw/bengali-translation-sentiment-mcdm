@@ -1,0 +1,10 @@
+﻿family,model,Entertainment,Politics,Religion,Science & Health,Sports
+Transformer,BanglaBERT_BUET_NLP,2,1,2,2,1
+Transformer,BanglaBERT_Sagor,5,5,5,5,4
+Transformer,BanglaBERT_Kowsher,1,2,1,1,2
+Transformer,mBERT,3,4,3,3,3
+Transformer,XLM-R,4,3,4,4,5
+Lexicon,VADER_Auto,1,1,2,2,1
+Lexicon,VADER_Manual,2,2,1,1,2
+Lexicon,TextBlob_Auto,3,3,3,4,3
+Lexicon,TextBlob_Manual,4,4,4,3,4
