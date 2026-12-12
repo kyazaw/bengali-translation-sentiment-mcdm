@@ -4,4 +4,7 @@ pandas==3.0.5
 scipy==1.18.1
 scikit-learn==1.9.1
 matplotlib==3.11.2
+<<<<<<< HEAD
 seaborn==0.13.2
+=======
+>>>>>>> e00823341c79dd55ed6ae7655595c6316a89a0c5

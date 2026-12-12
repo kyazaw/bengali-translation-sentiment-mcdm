@@ -16,7 +16,11 @@ authors:
     given-names: "Nayan"
     affiliation: "Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology (BUET)"
 license: MIT
+<<<<<<< HEAD
 repository-code: "https://github.com/kyazaw/bengali-translation-sentiment-mcdm"
+=======
+repository-code: "https://github.com/OWNER/REPOSITORY"   # replace after creating the GitHub repository
+>>>>>>> e00823341c79dd55ed6ae7655595c6316a89a0c5
 doi: "10.5281/zenodo.XXXXXXX"                            # replace after the Zenodo release
 keywords:
   - Bengali

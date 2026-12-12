@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿category,model,class,share
 Entertainment,Manual,Positive,0.8323743766781742
 Entertainment,Manual,Neutral,0.05331799002685079
@@ -89,3 +90,96 @@ Sports,mBERT,Negative,0.3350912778904666
 Sports,XLM-R,Positive,0.6137931034482759
 Sports,XLM-R,Neutral,0.0036511156186612576
 Sports,XLM-R,Negative,0.38255578093306286
+=======
+﻿family,category,model,class,share
+Transformer,Entertainment,Manual labels,Positive,0.8323743766781742
+Transformer,Entertainment,Manual labels,Neutral,0.05331799002685079
+Transformer,Entertainment,Manual labels,Negative,0.11430763329497506
+Transformer,Entertainment,BanglaBERT_BUET_NLP,Positive,0.8431146912159571
+Transformer,Entertainment,BanglaBERT_BUET_NLP,Neutral,0.06022247794399693
+Transformer,Entertainment,BanglaBERT_BUET_NLP,Negative,0.09666283084004602
+Transformer,Entertainment,BanglaBERT_Sagor,Positive,0.7683160721135405
+Transformer,Entertainment,BanglaBERT_Sagor,Neutral,0.14307633294975067
+Transformer,Entertainment,BanglaBERT_Sagor,Negative,0.08860759493670886
+Transformer,Entertainment,BanglaBERT_Kowsher,Positive,0.8461833525124665
+Transformer,Entertainment,BanglaBERT_Kowsher,Neutral,0.04411200613732259
+Transformer,Entertainment,BanglaBERT_Kowsher,Negative,0.10970464135021098
+Transformer,Entertainment,mBERT,Positive,0.8270042194092827
+Transformer,Entertainment,mBERT,Neutral,0.037591100882240124
+Transformer,Entertainment,mBERT,Negative,0.13540467970847717
+Transformer,Entertainment,XLM-R,Positive,0.8369773686229383
+Transformer,Entertainment,XLM-R,Neutral,0.0015343306482546988
+Transformer,Entertainment,XLM-R,Negative,0.16148830072880707
+Transformer,Politics,Manual labels,Positive,0.6070182639031397
+Transformer,Politics,Manual labels,Neutral,0.18099733223886721
+Transformer,Politics,Manual labels,Negative,0.21198440385799303
+Transformer,Politics,BanglaBERT_BUET_NLP,Positive,0.7225528421916684
+Transformer,Politics,BanglaBERT_BUET_NLP,Neutral,0.08290580751077366
+Transformer,Politics,BanglaBERT_BUET_NLP,Negative,0.19454135029755798
+Transformer,Politics,BanglaBERT_Sagor,Positive,0.7391750461727888
+Transformer,Politics,BanglaBERT_Sagor,Neutral,0.07100348861071208
+Transformer,Politics,BanglaBERT_Sagor,Negative,0.18982146521649906
+Transformer,Politics,BanglaBERT_Kowsher,Positive,0.7022368151036322
+Transformer,Politics,BanglaBERT_Kowsher,Neutral,0.07859634721937205
+Transformer,Politics,BanglaBERT_Kowsher,Negative,0.21916683767699568
+Transformer,Politics,mBERT,Positive,0.5965524317668787
+Transformer,Politics,mBERT,Neutral,0.09686025035912169
+Transformer,Politics,mBERT,Negative,0.30658731787399957
+Transformer,Politics,XLM-R,Positive,0.7229632669813256
+Transformer,Politics,XLM-R,Neutral,0.010671044531089679
+Transformer,Politics,XLM-R,Negative,0.26636568848758463
+Transformer,Religion,Manual labels,Positive,0.9718364197530864
+Transformer,Religion,Manual labels,Neutral,0.022762345679012346
+Transformer,Religion,Manual labels,Negative,0.005401234567901234
+Transformer,Religion,BanglaBERT_BUET_NLP,Positive,0.9756944444444444
+Transformer,Religion,BanglaBERT_BUET_NLP,Neutral,0.008101851851851851
+Transformer,Religion,BanglaBERT_BUET_NLP,Negative,0.016203703703703703
+Transformer,Religion,BanglaBERT_Sagor,Positive,0.5389660493827161
+Transformer,Religion,BanglaBERT_Sagor,Neutral,0.45601851851851855
+Transformer,Religion,BanglaBERT_Sagor,Negative,0.005015432098765432
+Transformer,Religion,BanglaBERT_Kowsher,Positive,0.9837962962962963
+Transformer,Religion,BanglaBERT_Kowsher,Neutral,0.010030864197530864
+Transformer,Religion,BanglaBERT_Kowsher,Negative,0.006172839506172839
+Transformer,Religion,mBERT,Positive,0.9787808641975309
+Transformer,Religion,mBERT,Neutral,0.006944444444444444
+Transformer,Religion,mBERT,Negative,0.01427469135802469
+Transformer,Religion,XLM-R,Positive,0.9876543209876543
+Transformer,Religion,XLM-R,Neutral,0.0019290123456790122
+Transformer,Religion,XLM-R,Negative,0.010416666666666666
+Transformer,Science & Health,Manual labels,Positive,0.9887187751813054
+Transformer,Science & Health,Manual labels,Neutral,0.008863819500402902
+Transformer,Science & Health,Manual labels,Negative,0.0024174053182917004
+Transformer,Science & Health,BanglaBERT_BUET_NLP,Positive,0.9931506849315068
+Transformer,Science & Health,BanglaBERT_BUET_NLP,Neutral,0.0036261079774375505
+Transformer,Science & Health,BanglaBERT_BUET_NLP,Negative,0.0032232070910556
+Transformer,Science & Health,BanglaBERT_Sagor,Positive,0.15511684125705077
+Transformer,Science & Health,BanglaBERT_Sagor,Neutral,0.8424657534246576
+Transformer,Science & Health,BanglaBERT_Sagor,Negative,0.0024174053182917004
+Transformer,Science & Health,BanglaBERT_Kowsher,Positive,0.9923448831587429
+Transformer,Science & Health,BanglaBERT_Kowsher,Neutral,0.0036261079774375505
+Transformer,Science & Health,BanglaBERT_Kowsher,Negative,0.0040290088638195
+Transformer,Science & Health,mBERT,Positive,0.991539081385979
+Transformer,Science & Health,mBERT,Neutral,0.0028203062046736503
+Transformer,Science & Health,mBERT,Negative,0.0056406124093473006
+Transformer,Science & Health,XLM-R,Positive,0.9923448831587429
+Transformer,Science & Health,XLM-R,Neutral,0.00040290088638195
+Transformer,Science & Health,XLM-R,Negative,0.007252215954875101
+Transformer,Sports,Manual labels,Positive,0.565922920892495
+Transformer,Sports,Manual labels,Neutral,0.17160243407707912
+Transformer,Sports,Manual labels,Negative,0.26247464503042595
+Transformer,Sports,BanglaBERT_BUET_NLP,Positive,0.6596348884381339
+Transformer,Sports,BanglaBERT_BUET_NLP,Neutral,0.0872210953346856
+Transformer,Sports,BanglaBERT_BUET_NLP,Negative,0.2531440162271805
+Transformer,Sports,BanglaBERT_Sagor,Positive,0.6077079107505071
+Transformer,Sports,BanglaBERT_Sagor,Neutral,0.12089249492900608
+Transformer,Sports,BanglaBERT_Sagor,Negative,0.2713995943204868
+Transformer,Sports,BanglaBERT_Kowsher,Positive,0.6004056795131846
+Transformer,Sports,BanglaBERT_Kowsher,Neutral,0.08397565922920892
+Transformer,Sports,BanglaBERT_Kowsher,Negative,0.3156186612576065
+Transformer,Sports,mBERT,Positive,0.5991886409736308
+Transformer,Sports,mBERT,Neutral,0.06572008113590264
+Transformer,Sports,mBERT,Negative,0.33509127789046655
+Transformer,Sports,XLM-R,Positive,0.6137931034482759
+Transformer,Sports,XLM-R,Neutral,0.0036511156186612576
+Transformer,Sports,XLM-R,Negative,0.38255578093306286
+>>>>>>> e00823341c79dd55ed6ae7655595c6316a89a0c5

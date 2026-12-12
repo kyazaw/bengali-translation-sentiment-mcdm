@@ -57,4 +57,29 @@ summary = five.groupby("family")[["same_first_as_baseline_topsis", "same_first_a
 summary["cells"] = five.groupby("family").size()
 save(summary.reset_index(), "sensitivity_summary_counts.csv")
 
+<<<<<<< HEAD
 # Figures 11-12 (heatmaps) are drawn from sensitivity_all_schemes.csv by 08_figures.py
+=======
+# Figures 11-12: Spearman rho and agreement ratio per category and scheme
+schemes5 = [s for s in SCHEMES if s != "No time"]
+for fam, fig_no in [("Transformer", 11), ("Lexicon", 12)]:
+    d = five[five.family == fam]
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.2), sharey=True)
+    for ax, metric, title in [(axes[0], "spearman_rho", "Spearman correlation (TOPSIS vs COPRAS)"),
+                              (axes[1], "agreement_ratio", "Agreement ratio")]:
+        x = np.arange(len(CATEGORIES))
+        width = 0.16
+        for i, s in enumerate(schemes5):
+            vals = [d[(d.category == c) & (d.scheme == s)][metric].item() for c in CATEGORIES]
+            ax.bar(x + (i - 2) * width, vals, width, label=s)
+        ax.set_xticks(x, CATEGORIES, rotation=15)
+        ax.set_title(title)
+        ax.set_ylim(0, 1.05)
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="lower center", ncol=5, frameon=False)
+    fig.suptitle(f"Sensitivity analysis ({fam.lower()} models)")
+    fig.tight_layout(rect=(0, 0.08, 1, 1))
+    fig.savefig(FIGURES / f"figure{fig_no:02d}_sensitivity_{fam.lower()}.pdf")
+    plt.close(fig)
+    print(f"  wrote results/figures/figure{fig_no:02d}_sensitivity_{fam.lower()}.pdf")
+>>>>>>> e00823341c79dd55ed6ae7655595c6316a89a0c5
