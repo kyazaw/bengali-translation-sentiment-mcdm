@@ -1,0 +1,13 @@
+﻿tool,category,n,label_disagreement_pct,pos_neg_flips_pct,accuracy_manual,accuracy_auto,p_holm_mcnemar
+VADER,All,15018,34.6,2.3,0.547,0.339,0.0
+VADER,Entertainment,2607,59.3,1.6,0.758,0.239,0.0
+VADER,Politics,4872,37.7,4.7,0.592,0.509,1.6685272016320053e-23
+VADER,Religion,2592,41.8,0.1,0.471,0.066,0.0
+VADER,Science & Health,2482,3.8,0.2,0.136,0.113,3.37270085281276e-08
+VADER,Sports,2465,25.4,2.6,0.729,0.624,1.2039297177854677e-27
+TextBlob,All,15018,28.4,1.5,0.28,0.28,0.9648793449776744
+TextBlob,Entertainment,2607,55.2,1.0,0.171,0.168,1.0
+TextBlob,Politics,4872,34.0,2.6,0.448,0.469,0.0150285750163302
+TextBlob,Religion,2592,27.4,0.1,0.058,0.042,6.248411582854751e-06
+TextBlob,Science & Health,2482,3.7,0.3,0.035,0.032,0.9010951520031792
+TextBlob,Sports,2465,14.6,2.5,0.542,0.523,0.0117946310843109

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Code and data for: How Translation Quality Alters Sentiment Analysis of Bengali Text: A Multi-Criteria Evaluation"
+type: software
+authors:
+  - family-names: "Karmaker"
+    given-names: "Chitra Lekha"
+    affiliation: "Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology (BUET)"
+  - family-names: "Aziz"
+    given-names: "Ridwan Al"
+    affiliation: "Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology (BUET)"
+  - family-names: "Thowai"
+    given-names: "Kya Zaw"
+    affiliation: "Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology (BUET)"
+  - family-names: "Nath"
+    given-names: "Nayan"
+    affiliation: "Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology (BUET)"
+license: MIT
+repository-code: "https://github.com/kyazaw/bengali-translation-sentiment-mcdm"
+doi: "10.5281/zenodo.XXXXXXX"                            # replace after the Zenodo release
+keywords:
+  - Bengali
+  - sentiment analysis
+  - machine translation
+  - transformers
+  - CRITIC
+  - TOPSIS
+  - COPRAS

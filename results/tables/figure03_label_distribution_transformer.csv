@@ -1,0 +1,91 @@
+﻿category,model,class,share
+Entertainment,Manual,Positive,0.8323743766781742
+Entertainment,Manual,Neutral,0.05331799002685079
+Entertainment,Manual,Negative,0.11430763329497505
+Entertainment,BanglaBERT_BUET_NLP,Positive,0.8431146912159571
+Entertainment,BanglaBERT_BUET_NLP,Neutral,0.060222477943996926
+Entertainment,BanglaBERT_BUET_NLP,Negative,0.09666283084004602
+Entertainment,BanglaBERT_Sagor,Positive,0.7683160721135406
+Entertainment,BanglaBERT_Sagor,Neutral,0.14307633294975067
+Entertainment,BanglaBERT_Sagor,Negative,0.08860759493670885
+Entertainment,BanglaBERT_Kowsher,Positive,0.8461833525124665
+Entertainment,BanglaBERT_Kowsher,Neutral,0.0441120061373226
+Entertainment,BanglaBERT_Kowsher,Negative,0.10970464135021098
+Entertainment,mBERT,Positive,0.8270042194092827
+Entertainment,mBERT,Neutral,0.037591100882240124
+Entertainment,mBERT,Negative,0.13540467970847717
+Entertainment,XLM-R,Positive,0.8369773686229383
+Entertainment,XLM-R,Neutral,0.001534330648254699
+Entertainment,XLM-R,Negative,0.16148830072880707
+Politics,Manual,Positive,0.6070182639031397
+Politics,Manual,Neutral,0.18099733223886724
+Politics,Manual,Negative,0.21198440385799303
+Politics,BanglaBERT_BUET_NLP,Positive,0.7225528421916684
+Politics,BanglaBERT_BUET_NLP,Neutral,0.08290580751077366
+Politics,BanglaBERT_BUET_NLP,Negative,0.19454135029755798
+Politics,BanglaBERT_Sagor,Positive,0.7391750461727888
+Politics,BanglaBERT_Sagor,Neutral,0.07100348861071208
+Politics,BanglaBERT_Sagor,Negative,0.18982146521649906
+Politics,BanglaBERT_Kowsher,Positive,0.7022368151036322
+Politics,BanglaBERT_Kowsher,Neutral,0.07859634721937205
+Politics,BanglaBERT_Kowsher,Negative,0.21916683767699566
+Politics,mBERT,Positive,0.5965524317668787
+Politics,mBERT,Neutral,0.09686025035912169
+Politics,mBERT,Negative,0.30658731787399957
+Politics,XLM-R,Positive,0.7229632669813256
+Politics,XLM-R,Neutral,0.01067104453108968
+Politics,XLM-R,Negative,0.26636568848758463
+Religion,Manual,Positive,0.9718364197530864
+Religion,Manual,Neutral,0.022762345679012346
+Religion,Manual,Negative,0.005401234567901234
+Religion,BanglaBERT_BUET_NLP,Positive,0.9756944444444444
+Religion,BanglaBERT_BUET_NLP,Neutral,0.008101851851851851
+Religion,BanglaBERT_BUET_NLP,Negative,0.016203703703703703
+Religion,BanglaBERT_Sagor,Positive,0.5389660493827161
+Religion,BanglaBERT_Sagor,Neutral,0.45601851851851855
+Religion,BanglaBERT_Sagor,Negative,0.005015432098765432
+Religion,BanglaBERT_Kowsher,Positive,0.9837962962962963
+Religion,BanglaBERT_Kowsher,Neutral,0.010030864197530864
+Religion,BanglaBERT_Kowsher,Negative,0.006172839506172839
+Religion,mBERT,Positive,0.9787808641975309
+Religion,mBERT,Neutral,0.006944444444444444
+Religion,mBERT,Negative,0.014274691358024692
+Religion,XLM-R,Positive,0.9876543209876543
+Religion,XLM-R,Neutral,0.0019290123456790122
+Religion,XLM-R,Negative,0.010416666666666664
+Science & Health,Manual,Positive,0.9887187751813054
+Science & Health,Manual,Neutral,0.008863819500402902
+Science & Health,Manual,Negative,0.0024174053182917004
+Science & Health,BanglaBERT_BUET_NLP,Positive,0.9931506849315067
+Science & Health,BanglaBERT_BUET_NLP,Neutral,0.0036261079774375505
+Science & Health,BanglaBERT_BUET_NLP,Negative,0.0032232070910556006
+Science & Health,BanglaBERT_Sagor,Positive,0.15511684125705077
+Science & Health,BanglaBERT_Sagor,Neutral,0.8424657534246576
+Science & Health,BanglaBERT_Sagor,Negative,0.0024174053182917004
+Science & Health,BanglaBERT_Kowsher,Positive,0.9923448831587429
+Science & Health,BanglaBERT_Kowsher,Neutral,0.0036261079774375505
+Science & Health,BanglaBERT_Kowsher,Negative,0.0040290088638195
+Science & Health,mBERT,Positive,0.991539081385979
+Science & Health,mBERT,Neutral,0.0028203062046736503
+Science & Health,mBERT,Negative,0.0056406124093473006
+Science & Health,XLM-R,Positive,0.9923448831587429
+Science & Health,XLM-R,Neutral,0.0004029008863819501
+Science & Health,XLM-R,Negative,0.007252215954875101
+Sports,Manual,Positive,0.565922920892495
+Sports,Manual,Neutral,0.17160243407707912
+Sports,Manual,Negative,0.26247464503042595
+Sports,BanglaBERT_BUET_NLP,Positive,0.6596348884381339
+Sports,BanglaBERT_BUET_NLP,Neutral,0.0872210953346856
+Sports,BanglaBERT_BUET_NLP,Negative,0.2531440162271805
+Sports,BanglaBERT_Sagor,Positive,0.6077079107505071
+Sports,BanglaBERT_Sagor,Neutral,0.12089249492900608
+Sports,BanglaBERT_Sagor,Negative,0.2713995943204868
+Sports,BanglaBERT_Kowsher,Positive,0.6004056795131846
+Sports,BanglaBERT_Kowsher,Neutral,0.08397565922920892
+Sports,BanglaBERT_Kowsher,Negative,0.3156186612576065
+Sports,mBERT,Positive,0.5991886409736308
+Sports,mBERT,Neutral,0.06572008113590264
+Sports,mBERT,Negative,0.3350912778904666
+Sports,XLM-R,Positive,0.6137931034482759
+Sports,XLM-R,Neutral,0.0036511156186612576
+Sports,XLM-R,Negative,0.38255578093306286

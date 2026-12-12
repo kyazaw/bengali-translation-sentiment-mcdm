@@ -1,0 +1,76 @@
+﻿category,model,class,share
+Entertainment,Manual,Positive,0.8323743766781742
+Entertainment,Manual,Neutral,0.05331799002685079
+Entertainment,Manual,Negative,0.11430763329497505
+Entertainment,VADER_Auto,Positive,0.1990794016110472
+Entertainment,VADER_Auto,Neutral,0.7564250095895666
+Entertainment,VADER_Auto,Negative,0.04449558879938627
+Entertainment,VADER_Manual,Positive,0.7406981204449559
+Entertainment,VADER_Manual,Neutral,0.2186421173762946
+Entertainment,VADER_Manual,Negative,0.04065976217874952
+Entertainment,TextBlob_Auto,Positive,0.13310318373609512
+Entertainment,TextBlob_Auto,Neutral,0.8316072113540468
+Entertainment,TextBlob_Auto,Negative,0.03528960490985807
+Entertainment,TextBlob_Manual,Positive,0.15074798619102417
+Entertainment,TextBlob_Manual,Neutral,0.3379363252780974
+Entertainment,TextBlob_Manual,Negative,0.5113156885308784
+Politics,Manual,Positive,0.6070182639031397
+Politics,Manual,Neutral,0.18099733223886724
+Politics,Manual,Negative,0.21198440385799303
+Politics,VADER_Auto,Positive,0.47055202134208907
+Politics,VADER_Auto,Neutral,0.42089062179355635
+Politics,VADER_Auto,Negative,0.10855735686435461
+Politics,VADER_Manual,Positive,0.5743021346469622
+Politics,VADER_Manual,Neutral,0.30972906403940886
+Politics,VADER_Manual,Negative,0.1159688013136289
+Politics,TextBlob_Auto,Positive,0.42704699363841575
+Politics,TextBlob_Auto,Neutral,0.5025651549353581
+Politics,TextBlob_Auto,Negative,0.07038785142622614
+Politics,TextBlob_Manual,Positive,0.4295977011494253
+Politics,TextBlob_Manual,Neutral,0.5092364532019704
+Politics,TextBlob_Manual,Negative,0.06116584564860427
+Religion,Manual,Positive,0.9718364197530864
+Religion,Manual,Neutral,0.022762345679012346
+Religion,Manual,Negative,0.005401234567901234
+Religion,VADER_Auto,Positive,0.0474537037037037
+Religion,VADER_Auto,Neutral,0.9444444444444444
+Religion,VADER_Auto,Negative,0.008101851851851851
+Religion,VADER_Manual,Positive,0.4533179012345679
+Religion,VADER_Manual,Neutral,0.5381944444444444
+Religion,VADER_Manual,Negative,0.008487654320987654
+Religion,TextBlob_Auto,Positive,0.02546296296296296
+Religion,TextBlob_Auto,Neutral,0.9660493827160493
+Religion,TextBlob_Auto,Negative,0.008487654320987654
+Religion,TextBlob_Manual,Positive,0.03742283950617284
+Religion,TextBlob_Manual,Neutral,0.7098765432098766
+Religion,TextBlob_Manual,Negative,0.2527006172839506
+Science & Health,Manual,Positive,0.9887187751813054
+Science & Health,Manual,Neutral,0.008863819500402902
+Science & Health,Manual,Negative,0.0024174053182917004
+Science & Health,VADER_Auto,Positive,0.11361804995970991
+Science & Health,VADER_Auto,Neutral,0.8827558420628524
+Science & Health,VADER_Auto,Negative,0.0036261079774375505
+Science & Health,VADER_Manual,Positive,0.13174858984689766
+Science & Health,VADER_Manual,Neutral,0.8638195004029009
+Science & Health,VADER_Manual,Negative,0.004431909750201451
+Science & Health,TextBlob_Auto,Positive,0.0265914585012087
+Science & Health,TextBlob_Auto,Neutral,0.9665592264302981
+Science & Health,TextBlob_Auto,Negative,0.00684931506849315
+Science & Health,TextBlob_Manual,Positive,0.032232070910556
+Science & Health,TextBlob_Manual,Neutral,0.9617244157937147
+Science & Health,TextBlob_Manual,Negative,0.0060435132957292505
+Sports,Manual,Positive,0.565922920892495
+Sports,Manual,Neutral,0.17160243407707912
+Sports,Manual,Negative,0.26247464503042595
+Sports,VADER_Auto,Positive,0.5253549695740365
+Sports,VADER_Auto,Neutral,0.3537525354969574
+Sports,VADER_Auto,Negative,0.12089249492900608
+Sports,VADER_Manual,Positive,0.6430020283975659
+Sports,VADER_Manual,Neutral,0.2008113590263692
+Sports,VADER_Manual,Negative,0.15618661257606492
+Sports,TextBlob_Auto,Positive,0.4320486815415821
+Sports,TextBlob_Auto,Neutral,0.43569979716024343
+Sports,TextBlob_Auto,Negative,0.13225152129817444
+Sports,TextBlob_Manual,Positive,0.44056795131845844
+Sports,TextBlob_Manual,Neutral,0.40486815415821503
+Sports,TextBlob_Manual,Negative,0.15456389452332658

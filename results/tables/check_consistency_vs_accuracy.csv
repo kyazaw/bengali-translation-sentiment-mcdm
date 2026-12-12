@@ -1,0 +1,3 @@
+﻿family,pairs,rho_consistency_accuracy,rho_leave_one_out
+Transformer,25,0.91,0.9
+Lexicon,20,-0.8,-0.81

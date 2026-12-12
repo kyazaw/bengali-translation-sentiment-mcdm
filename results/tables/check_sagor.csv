@@ -1,0 +1,13 @@
+﻿check,value
+"Sagor Neutral share, Science & Health",84.2
+"Manual Positive share, Science & Health",98.9
+"Sagor Neutral share, Religion",45.6
+"Manual Positive share, Religion",97.2
+Politics positives (manual),2958.0
+Politics positives classified Positive by Sagor,2766.0
+"Sagor overall accuracy with relabeling Positive->Positive, Neutral->Neutral, Negative->Negative",0.6146
+"Sagor overall accuracy with relabeling Positive->Positive, Neutral->Negative, Negative->Neutral",0.5501
+"Sagor overall accuracy with relabeling Positive->Neutral, Neutral->Positive, Negative->Negative",0.3719
+"Sagor overall accuracy with relabeling Positive->Neutral, Neutral->Negative, Negative->Positive",0.0682
+"Sagor overall accuracy with relabeling Positive->Negative, Neutral->Positive, Negative->Neutral",0.3173
+"Sagor overall accuracy with relabeling Positive->Negative, Neutral->Neutral, Negative->Positive",0.078
